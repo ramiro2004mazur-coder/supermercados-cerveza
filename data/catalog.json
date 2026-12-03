@@ -8278,5 +8278,21 @@
     "calibre": "710/730",
     "grupo": "Sin clasificar",
     "segmento": "Sin clasificar"
+  },
+  {
+    "id": "heineken-cerveza-heineken-473-ml",
+    "marca": "Heineken",
+    "sku": "Cerveza Heineken 473 Ml",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "guinness-cerveza-guinness-extra-stout-473-ml",
+    "marca": "Guinness",
+    "sku": "Cerveza Guinness Extra Stout 473 Ml",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
   }
 ]
