@@ -8294,5 +8294,77 @@
     "calibre": "473",
     "grupo": "Sin clasificar",
     "segmento": "Sin clasificar"
+  },
+  {
+    "id": "heineken-cerveza-heineken-rubia-1lt-ret",
+    "marca": "Heineken",
+    "sku": "Cerveza Heineken Rubia 1lt Ret",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "imperial-cerveza-imperial-lager-473cc",
+    "marca": "Imperial",
+    "sku": "Cerveza Imperial Lager 473cc",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "miller-cerveza-miller-genuine-draft-1lt-ret",
+    "marca": "Miller",
+    "sku": "Cerveza Miller Genuine Draft 1lt Ret",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "rabieta-cerveza-rabieta-red-irish-ale-473cc",
+    "marca": "Rabieta",
+    "sku": "Cerveza Rabieta Red Irish Ale 473cc",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "antares-cerveza-antares-lager-330-ml",
+    "marca": "Antares",
+    "sku": "Cerveza Antares Lager 330 Ml",
+    "calibre": "330/355",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "bavaria-cerveza-bavaria-8-6-original-500-ml",
+    "marca": "Bavaria",
+    "sku": "Cerveza Bavaria 8.6 Original 500 Ml",
+    "calibre": "600",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "bavaria-cerveza-bavaria-roja-500-ml",
+    "marca": "Bavaria",
+    "sku": "Cerveza Bavaria Roja 500 Ml",
+    "calibre": "600",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "bavaria-cerveza-bavaria-500-ml",
+    "marca": "Bavaria",
+    "sku": "Cerveza Bavaria 500 Ml",
+    "calibre": "600",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "miller-cerveza-miller-genuine-draft-600cc",
+    "marca": "Miller",
+    "sku": "Cerveza Miller Genuine Draft 600cc",
+    "calibre": "600",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
   }
 ]
