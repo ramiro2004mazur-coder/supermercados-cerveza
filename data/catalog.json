@@ -8366,5 +8366,29 @@
     "calibre": "600",
     "grupo": "Sin clasificar",
     "segmento": "Sin clasificar"
+  },
+  {
+    "id": "stella-artois-cerveza-stella-artois-pure-gold-710ml",
+    "marca": "Stella Artois",
+    "sku": "Cerveza Stella Artois Pure Gold 710ml",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "8-6-cerveza-8-6-i-p-a-intense-ipa-style-500ml",
+    "marca": "8.6",
+    "sku": "Cerveza 8.6 I.P.A Intense IPA Style 500ml",
+    "calibre": "600",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "8-6-cerveza-8-6-original-intense-blond-beer-500ml",
+    "marca": "8.6",
+    "sku": "Cerveza 8.6 Original Intense Blond Beer 500ml",
+    "calibre": "600",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
   }
 ]
