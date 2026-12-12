@@ -8390,5 +8390,269 @@
     "calibre": "600",
     "grupo": "Sin clasificar",
     "segmento": "Sin clasificar"
+  },
+  {
+    "id": "corona-cerveza-corona-cero-330cc-po-330-cc-sin-atributo",
+    "marca": "Corona",
+    "sku": "cerveza CORONA Cero 330cc - PO-330-cc. - (Sin Atributo)",
+    "calibre": "330/355",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "kunstmann-cerveza-kunstmann-ipa-session-470cc-lat-470-cc-sin-atributo",
+    "marca": "Kunstmann",
+    "sku": "cerveza KUNSTMANN Ipa Session 470cc - LAT-470-cc. - (Sin Atributo)",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "grolsch-cerveza-grolsch-pilsner-925cc-ret-bot-925-ml-retornable",
+    "marca": "Grolsch",
+    "sku": "cerveza GROLSCH Pilsner 925cc Ret - BOT-925-ml. - Retornable",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "guinness-cerveza-guinness-extra-stout-473cc-lat-473-cc-sin-atributo",
+    "marca": "Guinness",
+    "sku": "cerveza GUINNESS Extra Stout 473cc - LAT-473-cc. - (Sin Atributo)",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "pampa-brewing-cerveza-pampa-brewing-honey-473cc-lat-473-cc-sin-atributo",
+    "marca": "Pampa Brewing",
+    "sku": "cerveza Pampa Brewing Honey 473cc - LAT-473-cc. - (Sin Atributo)",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "antares-cerveza-antares-ipa-473cc-lat-473-ml-sin-atributo",
+    "marca": "Antares",
+    "sku": "cerveza ANTARES IPA 473cc - LAT-473-ml. - (Sin Atributo)",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "antares-cerveza-antares-caravana-473cc-lat-473-ml-sin-atributo",
+    "marca": "Antares",
+    "sku": "cerveza ANTARES Caravana 473cc - LAT-473-ml. - (Sin Atributo)",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "antares-cerveza-antares-lager-473cc-lat-473-cc-sin-atributo",
+    "marca": "Antares",
+    "sku": "cerveza ANTARES Lager 473cc - LAT-473-cc. - (Sin Atributo)",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "peroni-cerveza-rubia-peroni-nastro-azzurro-botella-330ml-bot-330-ml-sin-atributo",
+    "marca": "Peroni",
+    "sku": "CERVEZA RUBIA PERONI NASTRO AZZURRO BOTELLA 330ML - BOT-330-ml. - (Sin Atributo)",
+    "calibre": "330/355",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "miller-cerveza-miller-ed-330cc-bot-330-cc-sin-atributo",
+    "marca": "Miller",
+    "sku": "cerveza MILLER ED. 330cc - BOT-330-cc. - (Sin Atributo)",
+    "calibre": "330/355",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "miller-cerveza-miller-ed-473-lat-473-ml-sin-atributo",
+    "marca": "Miller",
+    "sku": "cerveza MILLER ED. 473 - LAT-473-ml. - (Sin Atributo)",
+    "calibre": "S/C",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "pampa-brewing-cerveza-pampa-brewing-cream-stout-473cc-lat-473-cc-sin-atributo",
+    "marca": "Pampa Brewing",
+    "sku": "cerveza Pampa Brewing Cream Stout 473cc - LAT-473-cc. - (Sin Atributo)",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "bierhaus-cerveza-bierhaus-ipa-473cc-lat-473-cc-sin-atributo",
+    "marca": "Bierhaus",
+    "sku": "cerveza BIERHAUS Ipa 473cc - LAT-473-cc. - (Sin Atributo)",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "pampa-brewing-cerveza-pampa-brewing-amber-ale-473cc-lat-473-cc-sin-atributo",
+    "marca": "Pampa Brewing",
+    "sku": "cerveza PAMPA BREWING Amber Ale 473cc - LAT-473-cc. - (Sin Atributo)",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "antares-cerveza-antares-scotch-473cc-lat-473-cc-sin-atributo",
+    "marca": "Antares",
+    "sku": "cerveza ANTARES Scotch 473cc - LAT-473-cc. - (Sin Atributo)",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "antares-cerveza-antares-honey-473cc-lat-473-cc-sin-atributo",
+    "marca": "Antares",
+    "sku": "cerveza ANTARES Honey 473cc - LAT-473-cc. - (Sin Atributo)",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "miller-cerveza-miller-genuine-draft-710cc-lat-710-ml-sin-atributo",
+    "marca": "Miller",
+    "sku": "cerveza MILLER Genuine Draft 710cc - LAT-710-ml. - (Sin Atributo)",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "kunstmann-cerveza-kunstmann-roja-torobayo-470cc-lat-470-ml-sin-atributo",
+    "marca": "Kunstmann",
+    "sku": "cerveza KUNSTMANN Roja Torobayo 470cc - LAT-470-ml. - (Sin Atributo)",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "miller-cerveza-miller-genuine-draft-1lt-ret-bot-1-lt-sin-atributo",
+    "marca": "Miller",
+    "sku": "cerveza MILLER Genuine Draft 1lt Ret - BOT-1-lt. - (Sin Atributo)",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "bierhaus-cerveza-bierhaus-golden-state-lager-473cc-lat-473-cc-sin-atributo",
+    "marca": "Bierhaus",
+    "sku": "cerveza BIERHAUS Golden State Lager 473cc - LAT-473-cc. - (Sin Atributo)",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "bierhaus-cerveza-bierhaus-honey-473cc-lat-473-cc-sin-atributo",
+    "marca": "Bierhaus",
+    "sku": "cerveza BIERHAUS Honey 473cc - LAT-473-cc. - (Sin Atributo)",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "bierhaus-cerveza-bierhaus-scotch-473cc-lat-473-cc-sin-atributo",
+    "marca": "Bierhaus",
+    "sku": "cerveza BIERHAUS Scotch 473cc - LAT-473-cc. - (Sin Atributo)",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "rabieta-cerveza-rabieta-golden-ale-473cc-lat-473-cc-sin-atributo",
+    "marca": "Rabieta",
+    "sku": "cerveza RABIETA Golden Ale 473cc - LAT-473-cc. - (Sin Atributo)",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "rabieta-cerveza-rabieta-american-ipa-473cc-lat-473-cc-sin-atributo",
+    "marca": "Rabieta",
+    "sku": "cerveza RABIETA American Ipa 473cc - LAT-473-cc. - (Sin Atributo)",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "rabieta-cerveza-rabieta-helles-munich-473cc-lat-473-cc-sin-atributo",
+    "marca": "Rabieta",
+    "sku": "cerveza RABIETA Helles Munich 473cc - LAT-473-cc. - (Sin Atributo)",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "bierhaus-cerveza-bierhaus-red-ipa-473cc-lat-473-cc-sin-atributo",
+    "marca": "Bierhaus",
+    "sku": "cerveza BIERHAUS Red Ipa 473cc - LAT-473-cc. - (Sin Atributo)",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "antares-cerveza-antares-kolsch-473cc-lat-473-cc-sin-atributo",
+    "marca": "Antares",
+    "sku": "cerveza ANTARES Kolsch 473cc - LAT-473-cc. - (Sin Atributo)",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "rabieta-cerveza-rabieta-red-irish-ale-473cc-lat-473-cc-sin-atributo",
+    "marca": "Rabieta",
+    "sku": "cerveza RABIETA Red Irish Ale 473cc - LAT-473-cc. - (Sin Atributo)",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "bavaria-cerveza-bavaria-lat-500-cc-sin-atributo",
+    "marca": "Bavaria",
+    "sku": "CERVEZA BAVARIA - LAT-500-cc. - (Sin Atributo)",
+    "calibre": "S/C",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "tsingtao-cerveza-tsingtao-lata-500ml-lat-500-ml-sin-atributo",
+    "marca": "Tsingtao",
+    "sku": "CERVEZA TSINGTAO LATA 500ML - LAT-500-ml. - (Sin Atributo)",
+    "calibre": "600",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "asahi-cervezas-asahi-super-dry-x330ml-bot-330-ml-sin-atributo",
+    "marca": "Asahi",
+    "sku": "Cervezas ASAHI Super dry x330ml - BOT-330-ml. - (Sin Atributo)",
+    "calibre": "330/355",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "miller-cerveza-miller-genuine-draft-600cc-bot-600-cc-sin-atributo",
+    "marca": "Miller",
+    "sku": "Cerveza MILLER Genuine Draft 600cc - BOT-600-cc. - (Sin Atributo)",
+    "calibre": "600",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "bavaria-cerveza-bavaria-8-6-lat-500-cc-sin-atributo",
+    "marca": "Bavaria",
+    "sku": "CERVEZA BAVARIA 8.6 - LAT-500-cc. - (Sin Atributo)",
+    "calibre": "S/C",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
   }
 ]
