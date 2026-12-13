@@ -8654,5 +8654,53 @@
     "calibre": "S/C",
     "grupo": "Sin clasificar",
     "segmento": "Sin clasificar"
+  },
+  {
+    "id": "rabieta-cerveza-rubia-rabieta-golden-ale-473-ml",
+    "marca": "Rabieta",
+    "sku": "Cerveza rubia Rabieta Golden Ale 473 ml",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "pampa-brewing-cerveza-pampa-brewing-lager-473cc-lat-473-ml-sin-atributo",
+    "marca": "Pampa Brewing",
+    "sku": "cerveza PAMPA BREWING Lager 473cc - LAT-473-ml. - (Sin Atributo)",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "rabieta-cerveza-rabieta-red-honey-473cc-lat-473-cc-sin-atributo",
+    "marca": "Rabieta",
+    "sku": "cerveza RABIETA Red Honey 473cc - LAT-473-cc. - (Sin Atributo)",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "grolsch-cerveza-grolsch-ipa-473cc-lat-473-cc-sin-atributo",
+    "marca": "Grolsch",
+    "sku": "cerveza GROLSCH Ipa 473cc - LAT-473-cc. - (Sin Atributo)",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "pilsen-callao-cerveza-pilsen-callao-305-ml",
+    "marca": "Pilsen Callao",
+    "sku": "Cerveza Pilsen Callao 305 Ml",
+    "calibre": "330/355",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "antares-cerveza-antares-playa-grande-473cc-lat-473-cc-sin-atributo",
+    "marca": "Antares",
+    "sku": "cerveza ANTARES Playa Grande 473cc - LAT-473-cc. - (Sin Atributo)",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
   }
 ]
