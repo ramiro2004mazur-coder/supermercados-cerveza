@@ -1,8 +1,8 @@
 {
   "meta": {
     "plataforma": "Supermercados",
-    "ultima_corrida": "2026-12-16T06:40:27.715105+00:00",
-    "sku_count": 1603,
+    "ultima_corrida": "2026-12-16T21:50:14.765346+00:00",
+    "sku_count": 1607,
     "cadenas": [
       "Carrefour",
       "Coto",
@@ -117009,6 +117009,12 @@
           "ptc": 1990.0,
           "dinamica": 0.1708,
           "promo_nominal": ""
+        },
+        "2026-12-16": {
+          "fleje": 2400.0,
+          "ptc": 1990.0,
+          "dinamica": 0.1708,
+          "promo_nominal": ""
         }
       }
     },
@@ -122884,6 +122890,12 @@
           "ptc": 2656.0,
           "dinamica": 0.17,
           "promo_nominal": "6x5 AMSTEL | Ofertas Internas"
+        },
+        "2026-12-16": {
+          "fleje": 3200.0,
+          "ptc": 3200.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -126176,6 +126188,12 @@
           "ptc": 22500.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-16": {
+          "fleje": 22500.0,
+          "ptc": 14625.0,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% ANDES | Ofertas Trafico"
         }
       }
     },
@@ -127729,6 +127747,12 @@
           "promo_nominal": ""
         },
         "2026-12-15": {
+          "fleje": 4050.0,
+          "ptc": 2632.5,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% IMPERIAL | Ofertas Trafico"
+        },
+        "2026-12-16": {
           "fleje": 4050.0,
           "ptc": 2632.5,
           "dinamica": 0.35,
@@ -147647,6 +147671,12 @@
           "ptc": 3750.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-16": {
+          "fleje": 3750.0,
+          "ptc": 2437.5,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% ANDES | Ofertas Trafico"
         }
       }
     },
@@ -149681,6 +149711,12 @@
           "ptc": 2800.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-16": {
+          "fleje": 2800.0,
+          "ptc": 2100.0,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% QUILMES | Ofertas Internas"
         }
       }
     },
@@ -153258,6 +153294,12 @@
           "ptc": 2437.5,
           "dinamica": 0.35,
           "promo_nominal": "2do al 70% ANDES | Ofertas Trafico"
+        },
+        "2026-12-16": {
+          "fleje": 3750.0,
+          "ptc": 2437.5,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% ANDES | Ofertas Trafico"
         }
       }
     },
@@ -155589,6 +155631,12 @@
           "promo_nominal": ""
         },
         "2026-12-15": {
+          "fleje": 3100.0,
+          "ptc": 2015.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35% Cervezas | Ecommerce"
+        },
+        "2026-12-16": {
           "fleje": 3100.0,
           "ptc": 2015.0,
           "dinamica": 0.35,
@@ -203954,6 +204002,12 @@
           "ptc": 4257.5,
           "dinamica": 0.35,
           "promo_nominal": "35% STELLA ARTOIS | Ofertas Internas"
+        },
+        "2026-12-16": {
+          "fleje": 6550.0,
+          "ptc": 4257.5,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% STELLA ARTOIS | Ofertas Internas"
         }
       }
     },
@@ -368240,6 +368294,12 @@
           "ptc": 2130.0,
           "dinamica": 0.4,
           "promo_nominal": "40% ANDES | Ofertas Trafico"
+        },
+        "2026-12-16": {
+          "fleje": 3550.0,
+          "ptc": 2307.5,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% ANDES | Ofertas Trafico"
         }
       }
     },
@@ -411078,6 +411138,12 @@
           "ptc": 2175.0,
           "dinamica": 0.25,
           "promo_nominal": "25% QUILMES | Ofertas Internas"
+        },
+        "2026-12-16": {
+          "fleje": 2800.0,
+          "ptc": 2100.0,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% QUILMES | Ofertas Internas"
         }
       }
     },
@@ -445589,6 +445655,12 @@
           "ptc": 4500.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-16": {
+          "fleje": 4500.0,
+          "ptc": 4500.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -452958,6 +453030,12 @@
           "promo_nominal": "40% STELLA ARTOIS | Ofertas Trafico"
         },
         "2026-12-15": {
+          "fleje": 6400.0,
+          "ptc": 4800.0,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% STELLA ARTOIS | Ofertas Internas"
+        },
+        "2026-12-16": {
           "fleje": 6400.0,
           "ptc": 4800.0,
           "dinamica": 0.25,
@@ -465568,6 +465646,12 @@
           "ptc": 14625.0,
           "dinamica": 0.35,
           "promo_nominal": "2do al 70% ANDES | Ofertas Trafico"
+        },
+        "2026-12-16": {
+          "fleje": 22500.0,
+          "ptc": 14625.0,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% ANDES | Ofertas Trafico"
         }
       }
     },
@@ -473115,6 +473199,12 @@
           "promo_nominal": "2do al 70% STELLA ARTOIS | Ofertas Trafico"
         },
         "2026-12-15": {
+          "fleje": 4700.0,
+          "ptc": 3055.0,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% STELLA ARTOIS | Ofertas Trafico"
+        },
+        "2026-12-16": {
           "fleje": 4700.0,
           "ptc": 3055.0,
           "dinamica": 0.35,
@@ -486799,6 +486889,12 @@
           "promo_nominal": "2do al 70% QUILMES | Ofertas Trafico"
         },
         "2026-12-15": {
+          "fleje": 2800.0,
+          "ptc": 1820.0,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% QUILMES | Ofertas Trafico"
+        },
+        "2026-12-16": {
           "fleje": 2800.0,
           "ptc": 1820.0,
           "dinamica": 0.35,
@@ -516082,6 +516178,12 @@
           "ptc": 5250.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-16": {
+          "fleje": 5250.0,
+          "ptc": 3937.5,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% BUDWEISER | Ofertas Internas"
         }
       }
     },
@@ -516376,6 +516478,12 @@
           "promo_nominal": "30% Cervezas | Ecommerce"
         },
         "2026-12-15": {
+          "fleje": 3300.0,
+          "ptc": 2310.0,
+          "dinamica": 0.3,
+          "promo_nominal": "30% Cervezas | Ecommerce"
+        },
+        "2026-12-16": {
           "fleje": 3300.0,
           "ptc": 2310.0,
           "dinamica": 0.3,
@@ -516900,6 +517008,12 @@
           "promo_nominal": "2do al 70% QUILMES | Ofertas Trafico"
         },
         "2026-12-15": {
+          "fleje": 16800.0,
+          "ptc": 10920.0,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% QUILMES | Ofertas Trafico"
+        },
+        "2026-12-16": {
           "fleje": 16800.0,
           "ptc": 10920.0,
           "dinamica": 0.35,
@@ -520939,6 +521053,12 @@
           "ptc": 22500.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-16": {
+          "fleje": 22500.0,
+          "ptc": 14625.0,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% ANDES | Ofertas Trafico"
         }
       }
     },
@@ -521028,6 +521148,12 @@
           "ptc": 12690.0,
           "dinamica": 0.4,
           "promo_nominal": "40% ANDES | Ofertas Trafico"
+        },
+        "2026-12-16": {
+          "fleje": 21150.0,
+          "ptc": 13747.5,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% ANDES | Ofertas Trafico"
         }
       }
     },
@@ -526679,6 +526805,12 @@
           "ptc": 3150.0,
           "dinamica": 0.3,
           "promo_nominal": "30% Heineken | Ofertas Internas"
+        },
+        "2026-12-16": {
+          "fleje": 4500.0,
+          "ptc": 2925.0,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% HEINEKEN | Ofertas Internas"
         }
       }
     },
@@ -529236,6 +529368,12 @@
           "ptc": 2730.0,
           "dinamica": 0.35,
           "promo_nominal": "2do al 70% Max 48 unidades Combinable RABIETA"
+        },
+        "2026-12-16": {
+          "fleje": 4200.0,
+          "ptc": 2730.0,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% Max 48 unidades Combinable RABIETA"
         }
       }
     },
@@ -531407,6 +531545,74 @@
         "2026-12-16": {
           "fleje": 5750.0,
           "ptc": 5750.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        }
+      }
+    },
+    {
+      "id": "jumbo-pilsen-callao-cerveza-pilsen-callao-305-ml",
+      "cadena": "Jumbo",
+      "marca": "Pilsen Callao",
+      "sku": "Cerveza Pilsen Callao 305 Ml",
+      "calibre": "330/355",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-16": {
+          "fleje": 4200.0,
+          "ptc": 4200.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        }
+      }
+    },
+    {
+      "id": "jumbo-flensburger-cerveza-gold-bot-flensburger-330cc-bot-330-cc-sin-atributo",
+      "cadena": "Jumbo",
+      "marca": "Flensburger",
+      "sku": "Cerveza Gold Bot FLENSBURGER 330cc - BOT-330-cc. - (Sin Atributo)",
+      "calibre": "330/355",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-16": {
+          "fleje": 6700.0,
+          "ptc": 6700.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        }
+      }
+    },
+    {
+      "id": "jumbo-flensburger-cerveza-flensburger-dunkel-bot-swing-top-330ml-bot-330-ml-sin-atributo",
+      "cadena": "Jumbo",
+      "marca": "Flensburger",
+      "sku": "Cerveza FLENSBURGER Dunkel Bot. Swing-Top 330ml - BOT-330-ml. - (Sin Atributo)",
+      "calibre": "330/355",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-16": {
+          "fleje": 6700.0,
+          "ptc": 6700.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        }
+      }
+    },
+    {
+      "id": "jumbo-flensburger-cerveza-flensburger-pilsener-bot-swing-top-330ml-bot-330-ml-sin-atributo",
+      "cadena": "Jumbo",
+      "marca": "Flensburger",
+      "sku": "Cerveza FLENSBURGER Pilsener Bot. Swing-Top 330ml - BOT-330-ml. - (Sin Atributo)",
+      "calibre": "330/355",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-16": {
+          "fleje": 6700.0,
+          "ptc": 6700.0,
           "dinamica": 0.0,
           "promo_nominal": ""
         }

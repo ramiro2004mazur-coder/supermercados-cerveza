@@ -117065,6 +117065,12 @@
           "ptc": 1990.0,
           "dinamica": 0.1708,
           "promo_nominal": ""
+        },
+        "2026-12-16": {
+          "fleje": 2400.0,
+          "ptc": 1990.0,
+          "dinamica": 0.1708,
+          "promo_nominal": ""
         }
       },
       "volumen_l": 0.473
@@ -122957,6 +122963,12 @@
           "ptc": 2656.0,
           "dinamica": 0.17,
           "promo_nominal": "6x5 AMSTEL | Ofertas Internas"
+        },
+        "2026-12-16": {
+          "fleje": 3200.0,
+          "ptc": 3200.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       },
       "volumen_l": 0.473
@@ -126257,6 +126269,12 @@
           "ptc": 22500.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-16": {
+          "fleje": 22500.0,
+          "ptc": 14625.0,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% ANDES | Ofertas Trafico"
         }
       },
       "volumen_l": 0.473
@@ -127813,6 +127831,12 @@
           "promo_nominal": ""
         },
         "2026-12-15": {
+          "fleje": 4050.0,
+          "ptc": 2632.5,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% IMPERIAL | Ofertas Trafico"
+        },
+        "2026-12-16": {
           "fleje": 4050.0,
           "ptc": 2632.5,
           "dinamica": 0.35,
@@ -147778,6 +147802,12 @@
           "ptc": 3750.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-16": {
+          "fleje": 3750.0,
+          "ptc": 2437.5,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% ANDES | Ofertas Trafico"
         }
       },
       "volumen_l": 0.473
@@ -149818,6 +149848,12 @@
           "ptc": 2800.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-16": {
+          "fleje": 2800.0,
+          "ptc": 2100.0,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% QUILMES | Ofertas Internas"
         }
       },
       "volumen_l": 0.473
@@ -153405,6 +153441,12 @@
           "ptc": 2437.5,
           "dinamica": 0.35,
           "promo_nominal": "2do al 70% ANDES | Ofertas Trafico"
+        },
+        "2026-12-16": {
+          "fleje": 3750.0,
+          "ptc": 2437.5,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% ANDES | Ofertas Trafico"
         }
       },
       "volumen_l": 0.473
@@ -155741,6 +155783,12 @@
           "promo_nominal": ""
         },
         "2026-12-15": {
+          "fleje": 3100.0,
+          "ptc": 2015.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35% Cervezas | Ecommerce"
+        },
+        "2026-12-16": {
           "fleje": 3100.0,
           "ptc": 2015.0,
           "dinamica": 0.35,
@@ -204232,6 +204280,12 @@
           "ptc": 4257.5,
           "dinamica": 0.35,
           "promo_nominal": "35% STELLA ARTOIS | Ofertas Internas"
+        },
+        "2026-12-16": {
+          "fleje": 6550.0,
+          "ptc": 4257.5,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% STELLA ARTOIS | Ofertas Internas"
         }
       },
       "volumen_l": 0.71
@@ -368955,6 +369009,12 @@
           "ptc": 2130.0,
           "dinamica": 0.4,
           "promo_nominal": "40% ANDES | Ofertas Trafico"
+        },
+        "2026-12-16": {
+          "fleje": 3550.0,
+          "ptc": 2307.5,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% ANDES | Ofertas Trafico"
         }
       },
       "volumen_l": 0.473
@@ -411877,6 +411937,12 @@
           "ptc": 2175.0,
           "dinamica": 0.25,
           "promo_nominal": "25% QUILMES | Ofertas Internas"
+        },
+        "2026-12-16": {
+          "fleje": 2800.0,
+          "ptc": 2100.0,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% QUILMES | Ofertas Internas"
         }
       },
       "volumen_l": 0.473
@@ -446515,6 +446581,12 @@
           "ptc": 4500.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-16": {
+          "fleje": 4500.0,
+          "ptc": 4500.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       },
       "volumen_l": 0.33
@@ -453916,6 +453988,12 @@
           "promo_nominal": "40% STELLA ARTOIS | Ofertas Trafico"
         },
         "2026-12-15": {
+          "fleje": 6400.0,
+          "ptc": 4800.0,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% STELLA ARTOIS | Ofertas Internas"
+        },
+        "2026-12-16": {
           "fleje": 6400.0,
           "ptc": 4800.0,
           "dinamica": 0.25,
@@ -466574,6 +466652,12 @@
           "ptc": 14625.0,
           "dinamica": 0.35,
           "promo_nominal": "2do al 70% ANDES | Ofertas Trafico"
+        },
+        "2026-12-16": {
+          "fleje": 22500.0,
+          "ptc": 14625.0,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% ANDES | Ofertas Trafico"
         }
       },
       "volumen_l": 0.473
@@ -474175,6 +474259,12 @@
           "promo_nominal": "2do al 70% STELLA ARTOIS | Ofertas Trafico"
         },
         "2026-12-15": {
+          "fleje": 4700.0,
+          "ptc": 3055.0,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% STELLA ARTOIS | Ofertas Trafico"
+        },
+        "2026-12-16": {
           "fleje": 4700.0,
           "ptc": 3055.0,
           "dinamica": 0.35,
@@ -487921,6 +488011,12 @@
           "promo_nominal": "2do al 70% QUILMES | Ofertas Trafico"
         },
         "2026-12-15": {
+          "fleje": 2800.0,
+          "ptc": 1820.0,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% QUILMES | Ofertas Trafico"
+        },
+        "2026-12-16": {
           "fleje": 2800.0,
           "ptc": 1820.0,
           "dinamica": 0.35,
@@ -517328,6 +517424,12 @@
           "ptc": 5250.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-16": {
+          "fleje": 5250.0,
+          "ptc": 3937.5,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% BUDWEISER | Ofertas Internas"
         }
       },
       "volumen_l": 1.0
@@ -517624,6 +517726,12 @@
           "promo_nominal": "30% Cervezas | Ecommerce"
         },
         "2026-12-15": {
+          "fleje": 3300.0,
+          "ptc": 2310.0,
+          "dinamica": 0.3,
+          "promo_nominal": "30% Cervezas | Ecommerce"
+        },
+        "2026-12-16": {
           "fleje": 3300.0,
           "ptc": 2310.0,
           "dinamica": 0.3,
@@ -518152,6 +518260,12 @@
           "promo_nominal": "2do al 70% QUILMES | Ofertas Trafico"
         },
         "2026-12-15": {
+          "fleje": 16800.0,
+          "ptc": 10920.0,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% QUILMES | Ofertas Trafico"
+        },
+        "2026-12-16": {
           "fleje": 16800.0,
           "ptc": 10920.0,
           "dinamica": 0.35,
@@ -522218,6 +522332,12 @@
           "ptc": 22500.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-16": {
+          "fleje": 22500.0,
+          "ptc": 14625.0,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% ANDES | Ofertas Trafico"
         }
       },
       "volumen_l": 0.473
@@ -522308,6 +522428,12 @@
           "ptc": 12690.0,
           "dinamica": 0.4,
           "promo_nominal": "40% ANDES | Ofertas Trafico"
+        },
+        "2026-12-16": {
+          "fleje": 21150.0,
+          "ptc": 13747.5,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% ANDES | Ofertas Trafico"
         }
       },
       "volumen_l": 0.473
@@ -528014,6 +528140,12 @@
           "ptc": 3150.0,
           "dinamica": 0.3,
           "promo_nominal": "30% Heineken | Ofertas Internas"
+        },
+        "2026-12-16": {
+          "fleje": 4500.0,
+          "ptc": 2925.0,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% HEINEKEN | Ofertas Internas"
         }
       },
       "volumen_l": 0.473
@@ -530636,6 +530768,12 @@
           "ptc": 2730.0,
           "dinamica": 0.35,
           "promo_nominal": "2do al 70% Max 48 unidades Combinable RABIETA"
+        },
+        "2026-12-16": {
+          "fleje": 4200.0,
+          "ptc": 2730.0,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% Max 48 unidades Combinable RABIETA"
         }
       },
       "volumen_l": 0.473
@@ -532883,6 +533021,78 @@
         }
       },
       "volumen_l": 0.33
+    },
+    {
+      "id": "jumbo-pilsen-callao-cerveza-pilsen-callao-305-ml",
+      "cadena": "Jumbo",
+      "marca": "Pilsen Callao",
+      "sku": "Cerveza Pilsen Callao 305 Ml",
+      "calibre": "330/355",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-16": {
+          "fleje": 4200.0,
+          "ptc": 4200.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        }
+      },
+      "volumen_l": 0.305
+    },
+    {
+      "id": "jumbo-flensburger-cerveza-gold-bot-flensburger-330cc-bot-330-cc-sin-atributo",
+      "cadena": "Jumbo",
+      "marca": "Flensburger",
+      "sku": "Cerveza Gold Bot FLENSBURGER 330cc - BOT-330-cc. - (Sin Atributo)",
+      "calibre": "330/355",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-16": {
+          "fleje": 6700.0,
+          "ptc": 6700.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        }
+      },
+      "volumen_l": 0.33
+    },
+    {
+      "id": "jumbo-flensburger-cerveza-flensburger-dunkel-bot-swing-top-330ml-bot-330-ml-sin-atributo",
+      "cadena": "Jumbo",
+      "marca": "Flensburger",
+      "sku": "Cerveza FLENSBURGER Dunkel Bot. Swing-Top 330ml - BOT-330-ml. - (Sin Atributo)",
+      "calibre": "330/355",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-16": {
+          "fleje": 6700.0,
+          "ptc": 6700.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        }
+      },
+      "volumen_l": 0.33
+    },
+    {
+      "id": "jumbo-flensburger-cerveza-flensburger-pilsener-bot-swing-top-330ml-bot-330-ml-sin-atributo",
+      "cadena": "Jumbo",
+      "marca": "Flensburger",
+      "sku": "Cerveza FLENSBURGER Pilsener Bot. Swing-Top 330ml - BOT-330-ml. - (Sin Atributo)",
+      "calibre": "330/355",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-16": {
+          "fleje": 6700.0,
+          "ptc": 6700.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        }
+      },
+      "volumen_l": 0.33
     }
   ],
   "dates": [
@@ -533710,11 +533920,11 @@
       "marca": "Dia",
       "grupo": "Sin clasificar",
       "segmento": "Sin clasificar",
-      "dias": 101,
-      "dias_dinamica": 101,
+      "dias": 102,
+      "dias_dinamica": 102,
       "max_dinamica": 0.2383,
-      "avg_dinamica": 0.2028792079207921,
-      "avg_ptc": 1894.950495049505
+      "avg_dinamica": 0.20256470588235295,
+      "avg_ptc": 1895.8823529411766
     },
     {
       "cadena": "Jumbo",
@@ -533768,8 +533978,8 @@
       "dias": 94,
       "dias_dinamica": 78,
       "max_dinamica": 0.5,
-      "avg_dinamica": 0.21670353982300886,
-      "avg_ptc": 2567.2022123893803
+      "avg_dinamica": 0.21677704194260486,
+      "avg_ptc": 2566.1708609271523
     },
     {
       "cadena": "Jumbo",
@@ -533801,8 +534011,8 @@
       "dias": 94,
       "dias_dinamica": 55,
       "max_dinamica": 0.4,
-      "avg_dinamica": 0.1268864468864469,
-      "avg_ptc": 3586.50619047619
+      "avg_dinamica": 0.12642335766423357,
+      "avg_ptc": 3585.0955839416056
     },
     {
       "cadena": "Jumbo",
@@ -533853,11 +534063,11 @@
       "marca": "Andes Origen",
       "grupo": "CMQ",
       "segmento": "Core+",
-      "dias": 68,
-      "dias_dinamica": 55,
+      "dias": 69,
+      "dias_dinamica": 56,
       "max_dinamica": 0.4,
-      "avg_dinamica": 0.25588235294117645,
-      "avg_ptc": 15706.464705882354
+      "avg_dinamica": 0.2572463768115942,
+      "avg_ptc": 15690.791304347827
     },
     {
       "cadena": "Jumbo",
@@ -533889,8 +534099,8 @@
       "dias": 94,
       "dias_dinamica": 77,
       "max_dinamica": 0.5,
-      "avg_dinamica": 0.18015763546798028,
-      "avg_ptc": 3447.360108374384
+      "avg_dinamica": 0.1803248031496063,
+      "avg_ptc": 3446.5580807086612
     },
     {
       "cadena": "Jumbo",
@@ -533900,8 +534110,8 @@
       "dias": 94,
       "dias_dinamica": 82,
       "max_dinamica": 0.4,
-      "avg_dinamica": 0.2553719008264463,
-      "avg_ptc": 3562.498450413223
+      "avg_dinamica": 0.255761316872428,
+      "avg_ptc": 3557.8688271604938
     },
     {
       "cadena": "Jumbo",
@@ -533955,8 +534165,8 @@
       "dias": 93,
       "dias_dinamica": 79,
       "max_dinamica": 0.4,
-      "avg_dinamica": 0.2457070707070707,
-      "avg_ptc": 3241.158080808081
+      "avg_dinamica": 0.24623115577889448,
+      "avg_ptc": 3234.9964824120607
     },
     {
       "cadena": "Jumbo",
@@ -534066,7 +534276,7 @@
       "dias_dinamica": 0,
       "max_dinamica": 0.0,
       "avg_dinamica": 0.0,
-      "avg_ptc": 4405.533596837945
+      "avg_ptc": 4405.905511811024
     },
     {
       "cadena": "Jumbo",
@@ -534128,11 +534338,11 @@
       "marca": "Stella Artois",
       "grupo": "CMQ",
       "segmento": "Premium",
-      "dias": 85,
-      "dias_dinamica": 79,
+      "dias": 86,
+      "dias_dinamica": 80,
       "max_dinamica": 0.5,
-      "avg_dinamica": 0.31122222222222223,
-      "avg_ptc": 3907.171777777778
+      "avg_dinamica": 0.31143646408839776,
+      "avg_ptc": 3909.10729281768
     },
     {
       "cadena": "Disco",
@@ -534164,8 +534374,8 @@
       "dias": 77,
       "dias_dinamica": 72,
       "max_dinamica": 0.5,
-      "avg_dinamica": 0.2622507122507122,
-      "avg_ptc": 3042.4782051282054
+      "avg_dinamica": 0.2622159090909091,
+      "avg_ptc": 3039.800710227273
     },
     {
       "cadena": "Disco",
@@ -534219,8 +534429,8 @@
       "dias": 95,
       "dias_dinamica": 88,
       "max_dinamica": 0.4,
-      "avg_dinamica": 0.2706401766004415,
-      "avg_ptc": 3670.6221854304636
+      "avg_dinamica": 0.2708149779735683,
+      "avg_ptc": 3667.619713656388
     },
     {
       "cadena": "Disco",
@@ -535594,8 +535804,8 @@
       "dias": 67,
       "dias_dinamica": 32,
       "max_dinamica": 0.4,
-      "avg_dinamica": 0.1421774193548387,
-      "avg_ptc": 4889.308225806451
+      "avg_dinamica": 0.14384,
+      "avg_ptc": 4873.59376
     },
     {
       "cadena": "Jumbo",
@@ -536001,8 +536211,8 @@
       "dias": 84,
       "dias_dinamica": 75,
       "max_dinamica": 0.5,
-      "avg_dinamica": 0.2940944881889764,
-      "avg_ptc": 6108.4016535433075
+      "avg_dinamica": 0.294140625,
+      "avg_ptc": 6091.363359375
     },
     {
       "cadena": "Vea",
@@ -536628,8 +536838,8 @@
       "dias": 53,
       "dias_dinamica": 51,
       "max_dinamica": 0.4,
-      "avg_dinamica": 0.2928,
-      "avg_ptc": 3351.7203999999997
+      "avg_dinamica": 0.2937007874015748,
+      "avg_ptc": 3399.2523622047242
     },
     {
       "cadena": "Vea",
@@ -536892,8 +537102,8 @@
       "dias": 53,
       "dias_dinamica": 46,
       "max_dinamica": 0.4,
-      "avg_dinamica": 0.22883720930232557,
-      "avg_ptc": 8498.458139534883
+      "avg_dinamica": 0.22995391705069124,
+      "avg_ptc": 8554.92396313364
     },
     {
       "cadena": "Vea",
@@ -537167,8 +537377,8 @@
       "dias": 53,
       "dias_dinamica": 51,
       "max_dinamica": 0.4,
-      "avg_dinamica": 0.2827586206896552,
-      "avg_ptc": 7277.025862068966
+      "avg_dinamica": 0.28314285714285714,
+      "avg_ptc": 7314.0
     },
     {
       "cadena": "Vea",
@@ -537387,8 +537597,8 @@
       "dias": 48,
       "dias_dinamica": 48,
       "max_dinamica": 0.35,
-      "avg_dinamica": 0.2669014084507042,
-      "avg_ptc": 9589.032535211269
+      "avg_dinamica": 0.2673611111111111,
+      "avg_ptc": 9487.934861111113
     },
     {
       "cadena": "Jumbo",
@@ -537585,8 +537795,8 @@
       "dias": 25,
       "dias_dinamica": 17,
       "max_dinamica": 0.4,
-      "avg_dinamica": 0.20714285714285713,
-      "avg_ptc": 8811.547619047618
+      "avg_dinamica": 0.20813953488372092,
+      "avg_ptc": 8698.197674418605
     },
     {
       "cadena": "Disco",
@@ -537758,8 +537968,8 @@
       "marca": "Rabieta",
       "grupo": "Sin clasificar",
       "segmento": "Sin clasificar",
-      "dias": 1,
-      "dias_dinamica": 1,
+      "dias": 2,
+      "dias_dinamica": 2,
       "max_dinamica": 0.35,
       "avg_dinamica": 0.35,
       "avg_ptc": 2730.0
@@ -537796,6 +538006,28 @@
       "max_dinamica": 0.0,
       "avg_dinamica": 0.0,
       "avg_ptc": 10833.333333333334
+    },
+    {
+      "cadena": "Jumbo",
+      "marca": "Pilsen Callao",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dias": 1,
+      "dias_dinamica": 0,
+      "max_dinamica": 0.0,
+      "avg_dinamica": 0.0,
+      "avg_ptc": 4200.0
+    },
+    {
+      "cadena": "Jumbo",
+      "marca": "Flensburger",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dias": 1,
+      "dias_dinamica": 0,
+      "max_dinamica": 0.0,
+      "avg_dinamica": 0.0,
+      "avg_ptc": 6700.0
     }
   ],
   "fights": [
@@ -537888,9 +538120,9 @@
     }
   ],
   "meta": {
-    "generado": "2026-12-16 06:40:28",
-    "sku_rows": 1603,
-    "registros_validos": 85591,
+    "generado": "2026-12-16 21:50:15",
+    "sku_rows": 1607,
+    "registros_validos": 85618,
     "dias": 115,
     "cadenas": [
       "Carrefour",
