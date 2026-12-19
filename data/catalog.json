@@ -8782,5 +8782,517 @@
     "calibre": "710/730",
     "grupo": "Sin clasificar",
     "segmento": "Sin clasificar"
+  },
+  {
+    "id": "quilmes-cerveza-quilmes-clasica-1lt-ret-bot-10",
+    "marca": "Quilmes",
+    "sku": "cerveza QUILMES Clasica 1lt Ret - BOT-10",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "stella-artois-cerveza-stella-artois-pura-malta-975cc-r",
+    "marca": "Stella Artois",
+    "sku": "cerveza STELLA ARTOIS Pura Malta 975cc R",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "corona-cerveza-corona-cero-330cc-po-330-cc",
+    "marca": "Corona",
+    "sku": "cerveza CORONA Cero 330cc - PO-330-cc. -",
+    "calibre": "330/355",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "heineken-cerveza-heineken-rubia-710cc-lat-710-c",
+    "marca": "Heineken",
+    "sku": "cerveza HEINEKEN Rubia 710cc - LAT-710-c",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "heineken-cerveza-heineken-rubia-1lt-ret-bot-1-l",
+    "marca": "Heineken",
+    "sku": "cerveza HEINEKEN Rubia 1lt Ret - BOT-1-l",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "patagonia-cerveza-patagonia-vera-ipa-730cc-bot-7",
+    "marca": "Patagonia",
+    "sku": "cerveza PATAGONIA Vera Ipa 730cc - BOT-7",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "budweiser-cerveza-budweiser-rubia-1lt-ret-bot-10",
+    "marca": "Budweiser",
+    "sku": "cerveza BUDWEISER Rubia 1lt Ret - BOT-10",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "patagonia-cerveza-patagonia-amber-lager-730cc-bo",
+    "marca": "Patagonia",
+    "sku": "cerveza PATAGONIA Amber Lager 730cc - BO",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "schneider-cerveza-schneider-lager-rubia-473cc-la",
+    "marca": "Schneider",
+    "sku": "cerveza SCHNEIDER Lager Rubia 473cc - LA",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "michelob-cerveza-michelob-gluten-free-473cc-lat",
+    "marca": "Michelob",
+    "sku": "cerveza MICHELOB Gluten Free 473cc - LAT",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "antares-cerveza-antares-ipa-473cc-lat-473-ml",
+    "marca": "Antares",
+    "sku": "cerveza ANTARES IPA 473cc - LAT-473-ml.",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "imperial-cerveza-imperial-golden-473cc-lat-473",
+    "marca": "Imperial",
+    "sku": "cerveza IMPERIAL Golden 473cc - LAT-473-",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "andes-origen-cerveza-andes-origen-rubia-1lt-bot-1-l",
+    "marca": "Andes Origen",
+    "sku": "cerveza ANDES ORIGEN Rubia 1lt - BOT-1-l",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "imperial-cerveza-imperial-lager-473cc-lat-473-m",
+    "marca": "Imperial",
+    "sku": "cerveza IMPERIAL Lager 473cc - LAT-473-m",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "heineken-cerveza-heineken-rubia-330cc-bot-330-c",
+    "marca": "Heineken",
+    "sku": "cerveza HEINEKEN Rubia 330cc - BOT-330-c",
+    "calibre": "330/355",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "stella-artois-cerveza-stella-artois-rubia-710cc-4un",
+    "marca": "Stella Artois",
+    "sku": "cerveza STELLA ARTOIS  Rubia 710cc 4un -",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "kunstmann-cerveza-kunstmann-ipa-session-470cc-la",
+    "marca": "Kunstmann",
+    "sku": "cerveza KUNSTMANN Ipa Session 470cc - LA",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "antares-cerveza-antares-caravana-473cc-lat-473",
+    "marca": "Antares",
+    "sku": "cerveza ANTARES Caravana 473cc - LAT-473",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "andes-cerveza-andes-ipa-1lt-ret-bot-1-lt",
+    "marca": "Andes",
+    "sku": "cerveza ANDES Ipa 1lt Ret - BOT-1-lt. -",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "andes-origen-cerveza-andes-origen-roja-1lt-ret-bot",
+    "marca": "Andes Origen",
+    "sku": "cerveza ANDES ORIGEN Roja 1lt Ret - BOT-",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "schneider-cerveza-schneider-lager-rubia-1lt-bot",
+    "marca": "Schneider",
+    "sku": "cerveza SCHNEIDER Lager Rubia 1lt - BOT-",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "imperial-cerveza-imperial-stout-1lt-bot-1-lt",
+    "marca": "Imperial",
+    "sku": "Cerveza IMPERIAL Stout 1lt - BOT-1-lt. -",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "imperial-cerveza-imperial-rubia-1lt-bot-1000-ml",
+    "marca": "Imperial",
+    "sku": "cerveza IMPERIAL Rubia 1lt - BOT-1000-ml",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "brahma-cerveza-brahma-chopp-473cc-6un-pck-283",
+    "marca": "Brahma",
+    "sku": "cerveza BRAHMA Chopp 473cc 6un - PCK-283",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "brahma-cerveza-brahma-chopp-354cc-lat-354-ml",
+    "marca": "Brahma",
+    "sku": "cerveza BRAHMA Chopp 354cc - LAT-354-ml.",
+    "calibre": "330/355",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "antares-cerveza-antares-lager-473cc-lat-473-ml",
+    "marca": "Antares",
+    "sku": "cerveza ANTARES Lager 473cc - LAT-473-ml",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "miller-cerveza-miller-ed-330cc-bot-330-cc",
+    "marca": "Miller",
+    "sku": "cerveza MILLER ED. 330cc - BOT-330-cc. -",
+    "calibre": "330/355",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "michelob-cerveza-michelob-gluten-free-473cc-6un",
+    "marca": "Michelob",
+    "sku": "cerveza MICHELOB Gluten Free 473cc 6un -",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "miller-cerveza-miller-ed-473-lat-473-ml",
+    "marca": "Miller",
+    "sku": "cerveza MILLER ED. 473 - LAT-473-ml. - (",
+    "calibre": "S/C",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "guinness-cerveza-guinness-extra-stout-473cc-lat",
+    "marca": "Guinness",
+    "sku": "cerveza GUINNESS Extra Stout 473cc - LAT",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "pampa-brewing-cerveza-pampa-brewing-golden-ale-473cc",
+    "marca": "Pampa Brewing",
+    "sku": "cerveza PAMPA BREWING Golden Ale 473cc -",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "antares-cerveza-antares-scotch-473cc-lat-473-c",
+    "marca": "Antares",
+    "sku": "cerveza ANTARES Scotch 473cc - LAT-473-c",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "antares-cerveza-antares-honey-473cc-lat-473-cc",
+    "marca": "Antares",
+    "sku": "cerveza ANTARES Honey 473cc - LAT-473-cc",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "patagonia-cerveza-patagonia-vera-ipa-473cc-6un-p",
+    "marca": "Patagonia",
+    "sku": "cerveza PATAGONIA Vera Ipa 473cc 6un - P",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "imperial-cerveza-imperial-apa-473cc-lat-473-ml",
+    "marca": "Imperial",
+    "sku": "cerveza IMPERIAL Apa 473cc - LAT-473-ml.",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "andes-origen-cerveza-andes-origen-ipa-473cc-pck-6-u",
+    "marca": "Andes Origen",
+    "sku": "cerveza ANDES ORIGEN Ipa 473cc - PCK-6-u",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "patagonia-cerveza-patagonia-24-7-473cc-6un-pck-6",
+    "marca": "Patagonia",
+    "sku": "cerveza PATAGONIA 24.7 473cc 6un - PCK-6",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "warsteiner-cerveza-warsteiner-1lt-retornable-bot",
+    "marca": "Warsteiner",
+    "sku": "cerveza WARSTEINER 1lt Retornable - BOT-",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "pampa-brewing-cerveza-pampa-brewing-lager-473cc-lat",
+    "marca": "Pampa Brewing",
+    "sku": "cerveza PAMPA BREWING Lager 473cc - LAT-",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "peroni-cerveza-rubia-peroni-nastro-azzurro-bote",
+    "marca": "Peroni",
+    "sku": "CERVEZA RUBIA PERONI NASTRO AZZURRO BOTE",
+    "calibre": "S/C",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "grolsch-cerveza-grolsch-ipa-473cc-lat-473-cc",
+    "marca": "Grolsch",
+    "sku": "cerveza GROLSCH Ipa 473cc - LAT-473-cc.",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "bierhaus-cerveza-bierhaus-ipa-473cc-lat-473-cc",
+    "marca": "Bierhaus",
+    "sku": "cerveza BIERHAUS Ipa 473cc - LAT-473-cc.",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "pampa-brewing-cerveza-pampa-brewing-amber-ale-473cc",
+    "marca": "Pampa Brewing",
+    "sku": "cerveza PAMPA BREWING Amber Ale 473cc -",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "antares-cerveza-antares-kolsch-473cc-lat-473-c",
+    "marca": "Antares",
+    "sku": "cerveza ANTARES Kolsch 473cc - LAT-473-c",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "miller-cerveza-miller-genuine-draft-710cc-lat",
+    "marca": "Miller",
+    "sku": "cerveza MILLER Genuine Draft 710cc - LAT",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "kunstmann-cerveza-kunstmann-roja-torobayo-470cc",
+    "marca": "Kunstmann",
+    "sku": "cerveza KUNSTMANN Roja Torobayo 470cc -",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "miller-cerveza-miller-genuine-draft-1lt-ret-b",
+    "marca": "Miller",
+    "sku": "cerveza MILLER Genuine Draft 1lt Ret - B",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "antares-cerveza-antares-lager-330-ml-po-330-ml",
+    "marca": "Antares",
+    "sku": "cerveza ANTARES Lager 330 mL - PO-330-ml",
+    "calibre": "330/355",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "bierhaus-cerveza-bierhaus-golden-state-lager-473c",
+    "marca": "Bierhaus",
+    "sku": "cerveza BIERHAUS Golden State Lager 473c",
+    "calibre": "S/C",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "bierhaus-cerveza-bierhaus-scotch-473cc-lat-473",
+    "marca": "Bierhaus",
+    "sku": "cerveza BIERHAUS Scotch 473cc - LAT-473-",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "rabieta-cerveza-rabieta-red-honey-473cc-lat-47",
+    "marca": "Rabieta",
+    "sku": "cerveza RABIETA Red Honey 473cc - LAT-47",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "schneider-cerveza-schneider-lager-rubia-473cc-6un",
+    "marca": "Schneider",
+    "sku": "cerveza SCHNEIDER Lager Rubia 473cc 6un",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "antares-cerveza-antares-lager-660-ml-bot-660-m",
+    "marca": "Antares",
+    "sku": "cerveza ANTARES Lager 660 mL - BOT-660-m",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "salta-cautiva-cerveza-salta-cautiva-rubia-473cc-lat",
+    "marca": "Salta Cautiva",
+    "sku": "cerveza SALTA CAUTIVA Rubia 473cc - LAT-",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "cusquena-cerveza-cusque-aa-oscura-330cc-bot-33",
+    "marca": "Cusqueña",
+    "sku": "cerveza CUSQUE+?ªA Oscura 330cc - BOT-33",
+    "calibre": "330/355",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "rabieta-cerveza-rabieta-red-irish-ale-473cc-la",
+    "marca": "Rabieta",
+    "sku": "cerveza RABIETA Red Irish Ale 473cc - LA",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "bavaria-cerveza-bavaria-lat-500-cc-sin-atr",
+    "marca": "Bavaria",
+    "sku": "CERVEZA BAVARIA - LAT-500-cc. - (Sin Atr",
+    "calibre": "S/C",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "erdinger-cerveza-erdinger-bot-500-ml-negra",
+    "marca": "Erdinger",
+    "sku": "cerveza ERDINGER - BOT-500-ml. - Negra",
+    "calibre": "S/C",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "cusquena-cerveza-cusque-aa-rubia-330cc-bot-330",
+    "marca": "Cusqueña",
+    "sku": "cerveza CUSQUE+?ªA Rubia 330cc - BOT-330",
+    "calibre": "330/355",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "asahi-cervezas-asahi-super-dry-x330ml-bot-33",
+    "marca": "Asahi",
+    "sku": "Cervezas ASAHI Super dry x330ml - BOT-33",
+    "calibre": "330/355",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "bavaria-cereveza-bavaria-roja-8-6-lat-500-cc",
+    "marca": "Bavaria",
+    "sku": "Cereveza BAVARIA roja 8.6 - LAT-500-cc.",
+    "calibre": "S/C",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "tsingtao-cerveza-tsingtao-botella-640ml-bot-640",
+    "marca": "Tsingtao",
+    "sku": "CERVEZA TSINGTAO BOTELLA 640ML - BOT-640",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "bavaria-cerveza-bavaria-8-6-lat-500-cc-sin",
+    "marca": "Bavaria",
+    "sku": "CERVEZA BAVARIA 8.6 - LAT-500-cc. - (Sin",
+    "calibre": "S/C",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "antares-cerveza-antares-playa-grande-473cc-lat",
+    "marca": "Antares",
+    "sku": "cerveza ANTARES Playa Grande 473cc - LAT",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
   }
 ]

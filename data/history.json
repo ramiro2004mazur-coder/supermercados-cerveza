@@ -1,8 +1,8 @@
 {
   "meta": {
     "plataforma": "Supermercados",
-    "ultima_corrida": "2026-12-18T18:13:49.183920+00:00",
-    "sku_count": 1609,
+    "ultima_corrida": "2026-12-19T17:42:20.156296+00:00",
+    "sku_count": 1674,
     "cadenas": [
       "Carrefour",
       "Coto",
@@ -130,7 +130,8 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
   ],
   "pivot": [
     {
@@ -809,6 +810,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 1500.0,
+          "ptc": 1500.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 1500.0,
           "ptc": 1500.0,
           "dinamica": 0.0,
@@ -1508,6 +1515,12 @@
           "ptc": 1500.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 1500.0,
+          "ptc": 1500.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -2187,6 +2200,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 1500.0,
+          "ptc": 1500.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 1500.0,
           "ptc": 1500.0,
           "dinamica": 0.0,
@@ -3557,6 +3576,12 @@
           "ptc": 2463.75,
           "dinamica": 0.25,
           "promo_nominal": "2do al 50% Max 48 unidades Combinable MICHELOB"
+        },
+        "2026-12-19": {
+          "fleje": 3285.0,
+          "ptc": 2463.75,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable MICHELOB"
         }
       }
     },
@@ -4242,6 +4267,12 @@
           "promo_nominal": "2do al 50% Max 48 unidades Combinable STELLA ARTOIS"
         },
         "2026-12-18": {
+          "fleje": 4289.0,
+          "ptc": 3216.75,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable STELLA ARTOIS"
+        },
+        "2026-12-19": {
           "fleje": 4289.0,
           "ptc": 3216.75,
           "dinamica": 0.25,
@@ -4935,6 +4966,12 @@
           "ptc": 5448.75,
           "dinamica": 0.25,
           "promo_nominal": "2do al 50% Max 48 unidades Combinable STELLA ARTOIS"
+        },
+        "2026-12-19": {
+          "fleje": 7265.0,
+          "ptc": 5448.75,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable STELLA ARTOIS"
         }
       }
     },
@@ -5606,6 +5643,12 @@
           "ptc": 1439.75,
           "dinamica": 0.35,
           "promo_nominal": "2do al 70% Max 48 unidades Combinable QUILMES"
+        },
+        "2026-12-19": {
+          "fleje": 2215.0,
+          "ptc": 1439.75,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% Max 48 unidades Combinable QUILMES"
         }
       }
     },
@@ -6261,6 +6304,12 @@
           "promo_nominal": "2do al 50% Max 48 unidades Combinable CORONA"
         },
         "2026-12-18": {
+          "fleje": 4889.0,
+          "ptc": 3259.33,
+          "dinamica": 0.3333,
+          "promo_nominal": "3x2 Max 48 unidades Combinable CORONA"
+        },
+        "2026-12-19": {
           "fleje": 4889.0,
           "ptc": 3259.33,
           "dinamica": 0.3333,
@@ -6926,6 +6975,12 @@
           "promo_nominal": "2do al 50% Max 48 unidades Combinable ANDES"
         },
         "2026-12-18": {
+          "fleje": 3520.0,
+          "ptc": 2640.0,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable ANDES"
+        },
+        "2026-12-19": {
           "fleje": 3520.0,
           "ptc": 2640.0,
           "dinamica": 0.25,
@@ -7621,6 +7676,12 @@
           "promo_nominal": "2do al 50% Max 48 unidades Combinable QUILMES"
         },
         "2026-12-18": {
+          "fleje": 2800.0,
+          "ptc": 2100.0,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable QUILMES"
+        },
+        "2026-12-19": {
           "fleje": 2800.0,
           "ptc": 2100.0,
           "dinamica": 0.25,
@@ -8322,6 +8383,12 @@
           "ptc": 3306.75,
           "dinamica": 0.25,
           "promo_nominal": "2do al 50% Max 48 unidades Combinable STELLA ARTOIS"
+        },
+        "2026-12-19": {
+          "fleje": 4409.0,
+          "ptc": 3306.75,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable STELLA ARTOIS"
         }
       }
     },
@@ -9013,6 +9080,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 1749.0,
+          "ptc": 1749.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 1749.0,
           "ptc": 1749.0,
           "dinamica": 0.0,
@@ -9712,6 +9785,12 @@
           "ptc": 3007.5,
           "dinamica": 0.25,
           "promo_nominal": "2do al 50% Max 48 unidades Combinable QUILMES"
+        },
+        "2026-12-19": {
+          "fleje": 4010.0,
+          "ptc": 3007.5,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable QUILMES"
         }
       }
     },
@@ -10355,6 +10434,12 @@
           "promo_nominal": "2do al 50% Max 48 unidades Combinable STELLA ARTOIS"
         },
         "2026-12-18": {
+          "fleje": 3499.0,
+          "ptc": 2624.25,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable STELLA ARTOIS"
+        },
+        "2026-12-19": {
           "fleje": 3499.0,
           "ptc": 2624.25,
           "dinamica": 0.25,
@@ -11026,6 +11111,12 @@
           "promo_nominal": "2do al 50% Max 48 unidades Combinable CORONA"
         },
         "2026-12-18": {
+          "fleje": 8055.0,
+          "ptc": 5370.0,
+          "dinamica": 0.3333,
+          "promo_nominal": "3x2 Max 48 unidades Combinable CORONA"
+        },
+        "2026-12-19": {
           "fleje": 8055.0,
           "ptc": 5370.0,
           "dinamica": 0.3333,
@@ -12108,6 +12199,12 @@
           "ptc": 1653.75,
           "dinamica": 0.25,
           "promo_nominal": "2do al 50% Max 48 unidades Combinable BRAHMA"
+        },
+        "2026-12-19": {
+          "fleje": 2205.0,
+          "ptc": 1653.75,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable BRAHMA"
         }
       }
     },
@@ -12750,6 +12847,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 50000.0,
+          "ptc": 50000.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 50000.0,
           "ptc": 50000.0,
           "dinamica": 0.0,
@@ -13445,6 +13548,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3600.0,
+          "ptc": 3600.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3600.0,
           "ptc": 3600.0,
           "dinamica": 0.0,
@@ -14185,6 +14294,12 @@
           "ptc": 3149.0,
           "dinamica": 0.25,
           "promo_nominal": "2do al 50% Max 48 unidades Combinable BRAHMA"
+        },
+        "2026-12-19": {
+          "fleje": 4198.67,
+          "ptc": 3149.0,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable BRAHMA"
         }
       }
     },
@@ -14870,6 +14985,12 @@
           "promo_nominal": "2do al 50% Max 48 unidades Combinable ANDES"
         },
         "2026-12-18": {
+          "fleje": 3520.0,
+          "ptc": 2640.0,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable ANDES"
+        },
+        "2026-12-19": {
           "fleje": 3520.0,
           "ptc": 2640.0,
           "dinamica": 0.25,
@@ -16701,6 +16822,12 @@
           "ptc": 3697.5,
           "dinamica": 0.25,
           "promo_nominal": "2do al 50% Max 48 unidades Combinable ANDES"
+        },
+        "2026-12-19": {
+          "fleje": 4930.0,
+          "ptc": 3697.5,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable ANDES"
         }
       }
     },
@@ -17384,6 +17511,12 @@
           "ptc": 4889.25,
           "dinamica": 0.25,
           "promo_nominal": "2do al 50% Max 48 unidades Combinable STELLA ARTOIS"
+        },
+        "2026-12-19": {
+          "fleje": 6519.0,
+          "ptc": 4889.25,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable STELLA ARTOIS"
         }
       }
     },
@@ -18045,6 +18178,12 @@
           "promo_nominal": "2do al 50% Max 48 unidades Combinable QUILMES"
         },
         "2026-12-18": {
+          "fleje": 2800.0,
+          "ptc": 2100.0,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable QUILMES"
+        },
+        "2026-12-19": {
           "fleje": 2800.0,
           "ptc": 2100.0,
           "dinamica": 0.25,
@@ -18744,6 +18883,12 @@
           "ptc": 3216.75,
           "dinamica": 0.25,
           "promo_nominal": "2do al 50% Max 48 unidades Combinable STELLA ARTOIS"
+        },
+        "2026-12-19": {
+          "fleje": 4289.0,
+          "ptc": 3216.75,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable STELLA ARTOIS"
         }
       }
     },
@@ -19439,6 +19584,12 @@
           "ptc": 4600.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4300.0,
+          "ptc": 4300.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -20092,6 +20243,12 @@
           "ptc": 3794.5,
           "dinamica": 0.5,
           "promo_nominal": "2x1 Max 48 unidades Combinable PATAGONIA"
+        },
+        "2026-12-19": {
+          "fleje": 7589.0,
+          "ptc": 3794.5,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 Max 48 unidades Combinable PATAGONIA"
         }
       }
     },
@@ -20719,6 +20876,12 @@
         "2026-12-18": {
           "fleje": 3500.0,
           "ptc": 3500.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3300.0,
+          "ptc": 3300.0,
           "dinamica": 0.0,
           "promo_nominal": ""
         }
@@ -21413,6 +21576,12 @@
           "promo_nominal": "2do al 50% Max 48 unidades Combinable PATAGONIA"
         },
         "2026-12-18": {
+          "fleje": 7589.0,
+          "ptc": 3794.5,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 Max 48 unidades Combinable PATAGONIA"
+        },
+        "2026-12-19": {
           "fleje": 7589.0,
           "ptc": 3794.5,
           "dinamica": 0.5,
@@ -22774,6 +22943,12 @@
           "promo_nominal": "2do al 50% Max 48 unidades Combinable PATAGONIA"
         },
         "2026-12-18": {
+          "fleje": 5330.0,
+          "ptc": 2665.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 Max 48 unidades Combinable PATAGONIA"
+        },
+        "2026-12-19": {
           "fleje": 5330.0,
           "ptc": 2665.0,
           "dinamica": 0.5,
@@ -24809,6 +24984,12 @@
           "ptc": 3479.33,
           "dinamica": 0.3333,
           "promo_nominal": "3x2 Max 48 unidades Combinable BUDWEISER"
+        },
+        "2026-12-19": {
+          "fleje": 5219.0,
+          "ptc": 3479.33,
+          "dinamica": 0.3333,
+          "promo_nominal": "3x2 Max 48 unidades Combinable BUDWEISER"
         }
       }
     },
@@ -25500,6 +25681,12 @@
           "promo_nominal": "2do al 50% Max 48 unidades Combinable QUILMES"
         },
         "2026-12-18": {
+          "fleje": 4765.0,
+          "ptc": 3573.75,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable QUILMES"
+        },
+        "2026-12-19": {
           "fleje": 4765.0,
           "ptc": 3573.75,
           "dinamica": 0.25,
@@ -26199,6 +26386,12 @@
           "ptc": 2800.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 2800.0,
+          "ptc": 2800.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -26894,6 +27087,12 @@
           "ptc": 2500.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 2500.0,
+          "ptc": 2500.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -27254,6 +27453,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 50000.0,
+          "ptc": 50000.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 50000.0,
           "ptc": 50000.0,
           "dinamica": 0.0,
@@ -29206,6 +29411,12 @@
           "ptc": 4010.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4010.0,
+          "ptc": 4010.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -29901,6 +30112,12 @@
           "ptc": 2800.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 2800.0,
+          "ptc": 2800.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -30508,6 +30725,12 @@
           "promo_nominal": "2do al 50% Max 48 unidades Combinable BUDWEISER"
         },
         "2026-12-18": {
+          "fleje": 4429.0,
+          "ptc": 2952.67,
+          "dinamica": 0.3333,
+          "promo_nominal": "3x2 Max 48 unidades Combinable BUDWEISER"
+        },
+        "2026-12-19": {
           "fleje": 4429.0,
           "ptc": 2952.67,
           "dinamica": 0.3333,
@@ -31167,6 +31390,12 @@
           "promo_nominal": "2do al 50% Max 48 unidades Combinable QUILMES"
         },
         "2026-12-18": {
+          "fleje": 4765.0,
+          "ptc": 3573.75,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable QUILMES"
+        },
+        "2026-12-19": {
           "fleje": 4765.0,
           "ptc": 3573.75,
           "dinamica": 0.25,
@@ -31866,6 +32095,12 @@
           "ptc": 3500.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3500.0,
+          "ptc": 3500.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -32549,6 +32784,12 @@
           "ptc": 3200.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3000.0,
+          "ptc": 3000.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -33224,6 +33465,12 @@
         "2026-12-18": {
           "fleje": 3200.0,
           "ptc": 3200.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3000.0,
+          "ptc": 3000.0,
           "dinamica": 0.0,
           "promo_nominal": ""
         }
@@ -34136,6 +34383,12 @@
           "ptc": 2808.75,
           "dinamica": 0.25,
           "promo_nominal": "2do al 50% Max 48 unidades Combinable ANDES"
+        },
+        "2026-12-19": {
+          "fleje": 3745.0,
+          "ptc": 2808.75,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable ANDES"
         }
       }
     },
@@ -34815,6 +35068,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3500.0,
+          "ptc": 3500.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3500.0,
           "ptc": 3500.0,
           "dinamica": 0.0,
@@ -36175,6 +36434,12 @@
           "ptc": 1349.25,
           "dinamica": 0.25,
           "promo_nominal": "2do al 50% Max 48 unidades Combinable QUILMES"
+        },
+        "2026-12-19": {
+          "fleje": 1799.0,
+          "ptc": 1349.25,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable QUILMES"
         }
       }
     },
@@ -36858,6 +37123,12 @@
           "ptc": 7300.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 7300.0,
+          "ptc": 7300.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -37515,6 +37786,12 @@
         "2026-12-18": {
           "fleje": 3200.0,
           "ptc": 3200.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 2700.0,
+          "ptc": 2700.0,
           "dinamica": 0.0,
           "promo_nominal": ""
         }
@@ -38210,6 +38487,12 @@
         "2026-12-18": {
           "fleje": 3900.0,
           "ptc": 3900.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3700.0,
+          "ptc": 3700.0,
           "dinamica": 0.0,
           "promo_nominal": ""
         }
@@ -40095,6 +40378,12 @@
           "ptc": 4900.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4900.0,
+          "ptc": 4900.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -40790,6 +41079,12 @@
           "ptc": 4100.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4100.0,
+          "ptc": 4100.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -41451,6 +41746,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3300.0,
+          "ptc": 3300.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3300.0,
           "ptc": 3300.0,
           "dinamica": 0.0,
@@ -42150,6 +42451,12 @@
           "ptc": 6200.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 6200.0,
+          "ptc": 6200.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -42841,6 +43148,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3300.0,
+          "ptc": 3300.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3300.0,
           "ptc": 3300.0,
           "dinamica": 0.0,
@@ -44067,6 +44380,12 @@
           "ptc": 4400.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4400.0,
+          "ptc": 4400.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -44750,6 +45069,12 @@
           "ptc": 3400.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3200.0,
+          "ptc": 3200.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -45423,6 +45748,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3400.0,
+          "ptc": 3400.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3400.0,
           "ptc": 3400.0,
           "dinamica": 0.0,
@@ -46116,6 +46447,12 @@
           "ptc": 5500.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 5500.0,
+          "ptc": 5500.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -46579,6 +46916,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3300.0,
+          "ptc": 3300.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3300.0,
           "ptc": 3300.0,
           "dinamica": 0.0,
@@ -47190,6 +47533,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4900.0,
+          "ptc": 4900.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4900.0,
           "ptc": 4900.0,
           "dinamica": 0.0,
@@ -47889,6 +48238,12 @@
           "ptc": 3700.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3700.0,
+          "ptc": 3700.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -48580,6 +48935,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4700.0,
+          "ptc": 4700.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4700.0,
           "ptc": 4700.0,
           "dinamica": 0.0,
@@ -49452,6 +49813,12 @@
           "ptc": 5400.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 5400.0,
+          "ptc": 5400.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -50035,6 +50402,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4700.0,
+          "ptc": 4700.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4700.0,
           "ptc": 4700.0,
           "dinamica": 0.0,
@@ -50734,6 +51107,12 @@
           "ptc": 3500.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3500.0,
+          "ptc": 3500.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -51371,6 +51750,12 @@
           "promo_nominal": "2do al 70% Max 48 unidades Combinable RABIETA"
         },
         "2026-12-18": {
+          "fleje": 4200.0,
+          "ptc": 2730.0,
+          "dinamica": 0.35,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4200.0,
           "ptc": 2730.0,
           "dinamica": 0.35,
@@ -52699,6 +53084,12 @@
           "ptc": 3700.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3700.0,
+          "ptc": 3700.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -53294,6 +53685,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 6999.0,
+          "ptc": 6999.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 6999.0,
           "ptc": 6999.0,
           "dinamica": 0.0,
@@ -53993,6 +54390,12 @@
           "ptc": 3900.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3900.0,
+          "ptc": 3900.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -54660,6 +55063,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 5900.0,
+          "ptc": 5900.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 5900.0,
           "ptc": 5900.0,
           "dinamica": 0.0,
@@ -55355,6 +55764,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4700.0,
+          "ptc": 4700.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4700.0,
           "ptc": 4700.0,
           "dinamica": 0.0,
@@ -56335,6 +56750,12 @@
           "ptc": 3600.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3600.0,
+          "ptc": 3600.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -56780,6 +57201,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 5400.0,
+          "ptc": 5400.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 5400.0,
           "ptc": 5400.0,
           "dinamica": 0.0,
@@ -57373,6 +57800,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4000.0,
+          "ptc": 4000.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4000.0,
           "ptc": 4000.0,
           "dinamica": 0.0,
@@ -58072,6 +58505,12 @@
           "ptc": 4000.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4000.0,
+          "ptc": 4000.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -58767,6 +59206,12 @@
           "ptc": 4300.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4300.0,
+          "ptc": 4300.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -59444,6 +59889,12 @@
           "ptc": 3300.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3300.0,
+          "ptc": 3300.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -60103,6 +60554,12 @@
           "ptc": 2730.0,
           "dinamica": 0.35,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4200.0,
+          "ptc": 2730.0,
+          "dinamica": 0.35,
+          "promo_nominal": ""
         }
       }
     },
@@ -60566,6 +61023,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4800.0,
+          "ptc": 4800.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4800.0,
           "ptc": 4800.0,
           "dinamica": 0.0,
@@ -61175,6 +61638,12 @@
           "ptc": 4800.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4800.0,
+          "ptc": 4800.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -61542,6 +62011,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4739.0,
+          "ptc": 4739.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4739.0,
           "ptc": 4739.0,
           "dinamica": 0.0,
@@ -62075,6 +62550,12 @@
           "promo_nominal": "2do al 70% Max 48 unidades Combinable RABIETA"
         },
         "2026-12-18": {
+          "fleje": 4200.0,
+          "ptc": 2730.0,
+          "dinamica": 0.35,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4200.0,
           "ptc": 2730.0,
           "dinamica": 0.35,
@@ -62774,6 +63255,12 @@
           "ptc": 6599.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 6599.0,
+          "ptc": 6599.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -63469,6 +63956,12 @@
           "ptc": 6600.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 6600.0,
+          "ptc": 6600.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -63864,6 +64357,12 @@
           "ptc": 4739.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4739.0,
+          "ptc": 4739.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -64177,6 +64676,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4700.0,
+          "ptc": 4700.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4700.0,
           "ptc": 4700.0,
           "dinamica": 0.0,
@@ -64787,6 +65292,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4740.0,
+          "ptc": 4740.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4740.0,
           "ptc": 4740.0,
           "dinamica": 0.0,
@@ -65437,6 +65948,12 @@
           "ptc": 4739.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4739.0,
+          "ptc": 4739.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -66018,6 +66535,12 @@
           "ptc": 4700.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4700.0,
+          "ptc": 4700.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -66529,6 +67052,12 @@
           "promo_nominal": ""
         },
         "2026-12-03": {
+          "fleje": 5500.0,
+          "ptc": 5500.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 5500.0,
           "ptc": 5500.0,
           "dinamica": 0.0,
@@ -67228,6 +67757,12 @@
           "ptc": 4739.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4739.0,
+          "ptc": 4739.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -67919,6 +68454,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 6000.0,
+          "ptc": 6000.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 6000.0,
           "ptc": 6000.0,
           "dinamica": 0.0,
@@ -68630,6 +69171,12 @@
           "ptc": 1400.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 1400.0,
+          "ptc": 1400.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -69333,6 +69880,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 2290.0,
+          "ptc": 2290.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 2290.0,
           "ptc": 2290.0,
           "dinamica": 0.0,
@@ -70046,6 +70599,12 @@
           "ptc": 2300.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 2300.0,
+          "ptc": 2300.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -70749,6 +71308,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 2360.0,
+          "ptc": 2360.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 2360.0,
           "ptc": 2360.0,
           "dinamica": 0.0,
@@ -71460,6 +72025,12 @@
           "ptc": 2800.0,
           "dinamica": 0.2513,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3740.0,
+          "ptc": 2800.0,
+          "dinamica": 0.2513,
+          "promo_nominal": ""
         }
       }
     },
@@ -72163,6 +72734,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3970.0,
+          "ptc": 3970.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3970.0,
           "ptc": 3970.0,
           "dinamica": 0.0,
@@ -72874,6 +73451,12 @@
           "ptc": 2800.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 2800.0,
+          "ptc": 2800.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -73577,6 +74160,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 2500.0,
+          "ptc": 2500.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 2500.0,
           "ptc": 2500.0,
           "dinamica": 0.0,
@@ -74288,6 +74877,12 @@
           "ptc": 4000.0,
           "dinamica": 0.1011,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4450.0,
+          "ptc": 4000.0,
+          "dinamica": 0.1011,
+          "promo_nominal": ""
         }
       }
     },
@@ -74991,6 +75586,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 5000.0,
+          "ptc": 3200.0,
+          "dinamica": 0.36,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 5000.0,
           "ptc": 3200.0,
           "dinamica": 0.36,
@@ -75702,6 +76303,12 @@
           "ptc": 2700.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 2700.0,
+          "ptc": 2700.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -76405,6 +77012,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 2150.0,
+          "ptc": 2150.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 2150.0,
           "ptc": 2150.0,
           "dinamica": 0.0,
@@ -77116,6 +77729,12 @@
           "ptc": 2600.0,
           "dinamica": 0.2073,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3280.0,
+          "ptc": 2600.0,
+          "dinamica": 0.2073,
+          "promo_nominal": ""
         }
       }
     },
@@ -77819,6 +78438,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 2830.0,
+          "ptc": 1650.0,
+          "dinamica": 0.417,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 2830.0,
           "ptc": 1650.0,
           "dinamica": 0.417,
@@ -78531,6 +79156,12 @@
           "ptc": 3500.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3500.0,
+          "ptc": 3500.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -79234,6 +79865,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4050.0,
+          "ptc": 2400.0,
+          "dinamica": 0.4074,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4050.0,
           "ptc": 2400.0,
           "dinamica": 0.4074,
@@ -79945,6 +80582,12 @@
           "ptc": 2800.0,
           "dinamica": 0.2513,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3740.0,
+          "ptc": 2800.0,
+          "dinamica": 0.2513,
+          "promo_nominal": ""
         }
       }
     },
@@ -80648,6 +81291,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 2300.0,
+          "ptc": 2300.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 2300.0,
           "ptc": 2300.0,
           "dinamica": 0.0,
@@ -81359,6 +82008,12 @@
           "ptc": 2640.0,
           "dinamica": 0.25,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3520.0,
+          "ptc": 2640.0,
+          "dinamica": 0.25,
+          "promo_nominal": ""
         }
       }
     },
@@ -82062,6 +82717,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4250.0,
+          "ptc": 4250.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4250.0,
           "ptc": 4250.0,
           "dinamica": 0.0,
@@ -82773,6 +83434,12 @@
           "ptc": 2290.0,
           "dinamica": 0.2211,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 2940.0,
+          "ptc": 2290.0,
+          "dinamica": 0.2211,
+          "promo_nominal": ""
         }
       }
     },
@@ -83476,6 +84143,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 2800.0,
+          "ptc": 2190.0,
+          "dinamica": 0.2179,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 2800.0,
           "ptc": 2190.0,
           "dinamica": 0.2179,
@@ -84187,6 +84860,12 @@
           "ptc": 2980.0,
           "dinamica": 0.1946,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3700.0,
+          "ptc": 2980.0,
+          "dinamica": 0.1946,
+          "promo_nominal": ""
         }
       }
     },
@@ -84890,6 +85569,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4190.0,
+          "ptc": 3290.0,
+          "dinamica": 0.2148,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4190.0,
           "ptc": 3290.0,
           "dinamica": 0.2148,
@@ -85601,6 +86286,12 @@
           "ptc": 1660.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 1660.0,
+          "ptc": 1660.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -86304,6 +86995,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3960.0,
+          "ptc": 2450.0,
+          "dinamica": 0.3813,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3960.0,
           "ptc": 2450.0,
           "dinamica": 0.3813,
@@ -87015,6 +87712,12 @@
           "ptc": 3700.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3700.0,
+          "ptc": 3700.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -87712,6 +88415,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3290.0,
+          "ptc": 3290.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3290.0,
           "ptc": 3290.0,
           "dinamica": 0.0,
@@ -88423,6 +89132,12 @@
           "ptc": 2350.0,
           "dinamica": 0.2395,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3090.0,
+          "ptc": 2350.0,
+          "dinamica": 0.2395,
+          "promo_nominal": ""
         }
       }
     },
@@ -89120,6 +89835,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4280.0,
+          "ptc": 2490.0,
+          "dinamica": 0.4182,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4280.0,
           "ptc": 2490.0,
           "dinamica": 0.4182,
@@ -89831,6 +90552,12 @@
           "ptc": 3440.0,
           "dinamica": 0.2235,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4430.0,
+          "ptc": 3440.0,
+          "dinamica": 0.2235,
+          "promo_nominal": ""
         }
       }
     },
@@ -90534,6 +91261,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 2700.0,
+          "ptc": 2700.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 2700.0,
           "ptc": 2700.0,
           "dinamica": 0.0,
@@ -91245,6 +91978,12 @@
           "ptc": 3740.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3740.0,
+          "ptc": 3740.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -91948,6 +92687,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 6450.0,
+          "ptc": 6450.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 6450.0,
           "ptc": 6450.0,
           "dinamica": 0.0,
@@ -92659,6 +93404,12 @@
           "ptc": 3740.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3740.0,
+          "ptc": 3740.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -93362,6 +94113,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 2700.0,
+          "ptc": 2700.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 2700.0,
           "ptc": 2700.0,
           "dinamica": 0.0,
@@ -94073,6 +94830,12 @@
           "ptc": 3520.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3520.0,
+          "ptc": 3520.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -94776,6 +95539,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4470.0,
+          "ptc": 4470.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4470.0,
           "ptc": 4470.0,
           "dinamica": 0.0,
@@ -95487,6 +96256,12 @@
           "ptc": 8050.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 8050.0,
+          "ptc": 8050.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -96190,6 +96965,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 2200.0,
+          "ptc": 1750.0,
+          "dinamica": 0.2045,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 2200.0,
           "ptc": 1750.0,
           "dinamica": 0.2045,
@@ -96901,6 +97682,12 @@
           "ptc": 2700.0,
           "dinamica": 0.1,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3000.0,
+          "ptc": 2700.0,
+          "dinamica": 0.1,
+          "promo_nominal": ""
         }
       }
     },
@@ -97604,6 +98391,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3300.0,
+          "ptc": 2970.0,
+          "dinamica": 0.1,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3300.0,
           "ptc": 2970.0,
           "dinamica": 0.1,
@@ -98315,6 +99108,12 @@
           "ptc": 2700.0,
           "dinamica": 0.1,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3000.0,
+          "ptc": 2700.0,
+          "dinamica": 0.1,
+          "promo_nominal": ""
         }
       }
     },
@@ -99018,6 +99817,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 2490.0,
+          "ptc": 2490.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 2490.0,
           "ptc": 2490.0,
           "dinamica": 0.0,
@@ -99729,6 +100534,12 @@
           "ptc": 3750.0,
           "dinamica": 0.4094,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 6350.0,
+          "ptc": 3750.0,
+          "dinamica": 0.4094,
+          "promo_nominal": ""
         }
       }
     },
@@ -100432,6 +101243,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3690.0,
+          "ptc": 3690.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3690.0,
           "ptc": 3690.0,
           "dinamica": 0.0,
@@ -101143,6 +101960,12 @@
           "ptc": 4700.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4700.0,
+          "ptc": 4700.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -101846,6 +102669,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4700.0,
+          "ptc": 4700.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4700.0,
           "ptc": 4700.0,
           "dinamica": 0.0,
@@ -102557,6 +103386,12 @@
           "ptc": 3290.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3290.0,
+          "ptc": 3290.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -103260,6 +104095,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3740.0,
+          "ptc": 3740.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3740.0,
           "ptc": 3740.0,
           "dinamica": 0.0,
@@ -103974,6 +104815,12 @@
           "ptc": 5330.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 5330.0,
+          "ptc": 5330.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -104677,6 +105524,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3520.0,
+          "ptc": 3520.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3520.0,
           "ptc": 3520.0,
           "dinamica": 0.0,
@@ -105388,6 +106241,12 @@
           "ptc": 4890.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4890.0,
+          "ptc": 4890.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -106091,6 +106950,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3690.0,
+          "ptc": 3690.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3690.0,
           "ptc": 3690.0,
           "dinamica": 0.0,
@@ -106802,6 +107667,12 @@
           "ptc": 4680.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4680.0,
+          "ptc": 4680.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -107509,6 +108380,12 @@
           "ptc": 3240.0,
           "dinamica": 0.1,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3600.0,
+          "ptc": 3240.0,
+          "dinamica": 0.1,
+          "promo_nominal": ""
         }
       }
     },
@@ -108212,6 +109089,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4135.0,
+          "ptc": 4135.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4135.0,
           "ptc": 4135.0,
           "dinamica": 0.0,
@@ -108931,6 +109814,12 @@
           "ptc": 3395.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3395.0,
+          "ptc": 3395.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -109634,6 +110523,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4300.0,
+          "ptc": 3870.0,
+          "dinamica": 0.1,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4300.0,
           "ptc": 3870.0,
           "dinamica": 0.1,
@@ -110342,6 +111237,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4000.0,
+          "ptc": 2900.0,
+          "dinamica": 0.275,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4000.0,
           "ptc": 2900.0,
           "dinamica": 0.275,
@@ -111459,6 +112360,12 @@
           "ptc": 2500.0,
           "dinamica": 0.2378,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3280.0,
+          "ptc": 2500.0,
+          "dinamica": 0.2378,
+          "promo_nominal": ""
         }
       }
     },
@@ -112162,6 +113069,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3900.0,
+          "ptc": 3510.0,
+          "dinamica": 0.1,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3900.0,
           "ptc": 3510.0,
           "dinamica": 0.1,
@@ -113174,6 +114087,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4000.0,
+          "ptc": 4000.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4000.0,
           "ptc": 4000.0,
           "dinamica": 0.0,
@@ -115227,6 +116146,12 @@
           "ptc": 4340.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4340.0,
+          "ptc": 4340.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -115932,6 +116857,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4340.0,
+          "ptc": 4340.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4340.0,
           "ptc": 4340.0,
           "dinamica": 0.0,
@@ -116643,6 +117574,12 @@
           "ptc": 5190.0,
           "dinamica": 0.0564,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 5500.0,
+          "ptc": 5190.0,
+          "dinamica": 0.0564,
+          "promo_nominal": ""
         }
       }
     },
@@ -117346,6 +118283,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 2940.0,
+          "ptc": 2940.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 2940.0,
           "ptc": 2940.0,
           "dinamica": 0.0,
@@ -118302,6 +119245,12 @@
           "ptc": 2650.0,
           "dinamica": 0.4058,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4460.0,
+          "ptc": 2650.0,
+          "dinamica": 0.4058,
+          "promo_nominal": ""
         }
       }
     },
@@ -118933,6 +119882,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 2500.0,
+          "ptc": 2500.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 2500.0,
           "ptc": 2500.0,
           "dinamica": 0.0,
@@ -167638,6 +168593,12 @@
           "ptc": 2935.8,
           "dinamica": 0.4,
           "promo_nominal": "40% CORONA | Ofertas Trafico"
+        },
+        "2026-12-19": {
+          "fleje": 4893.0,
+          "ptc": 2935.8,
+          "dinamica": 0.4,
+          "promo_nominal": "40% CORONA | Ofertas Trafico"
         }
       }
     },
@@ -170039,6 +171000,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3250.0,
+          "ptc": 1950.0,
+          "dinamica": 0.4,
+          "promo_nominal": "2do al 80% AMSTEL | Ofertas Trafico"
+        },
+        "2026-12-19": {
           "fleje": 3250.0,
           "ptc": 1950.0,
           "dinamica": 0.4,
@@ -173437,6 +174404,12 @@
           "ptc": 1950.0,
           "dinamica": 0.4,
           "promo_nominal": "40% CERVEZAS | Ecommerce"
+        },
+        "2026-12-19": {
+          "fleje": 3250.0,
+          "ptc": 1950.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% CERVEZAS | Ecommerce"
         }
       }
     },
@@ -175124,6 +176097,12 @@
           "ptc": 2400.0,
           "dinamica": 0.4,
           "promo_nominal": "40% CERVEZAS | Ecommerce"
+        },
+        "2026-12-19": {
+          "fleje": 4000.0,
+          "ptc": 2400.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% CERVEZAS | Ecommerce"
         }
       }
     },
@@ -176303,6 +177282,12 @@
           "ptc": 2145.0,
           "dinamica": 0.35,
           "promo_nominal": "2do al 70% PAMPA BREWING | Ofertas Trafico"
+        },
+        "2026-12-19": {
+          "fleje": 3500.0,
+          "ptc": 2275.0,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% PAMPA BREWING | Ofertas Trafico"
         }
       }
     },
@@ -177364,6 +178349,12 @@
           "promo_nominal": "2do al 70% QUILMES | Ofertas Internas"
         },
         "2026-12-18": {
+          "fleje": 2250.0,
+          "ptc": 1125.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 QUILMES | Ofertas Trafico"
+        },
+        "2026-12-19": {
           "fleje": 2250.0,
           "ptc": 1125.0,
           "dinamica": 0.5,
@@ -179567,6 +180558,12 @@
           "promo_nominal": "2do al 70% IMPERIAL | Ofertas Trafico"
         },
         "2026-12-18": {
+          "fleje": 4100.0,
+          "ptc": 2460.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% CERVEZAS | Ecommerce"
+        },
+        "2026-12-19": {
           "fleje": 4100.0,
           "ptc": 2460.0,
           "dinamica": 0.4,
@@ -183651,6 +184648,12 @@
           "ptc": 2790.0,
           "dinamica": 0.4,
           "promo_nominal": "2do al 80% AMSTEL | Ofertas Trafico"
+        },
+        "2026-12-19": {
+          "fleje": 4650.0,
+          "ptc": 2790.0,
+          "dinamica": 0.4,
+          "promo_nominal": "2do al 80% AMSTEL | Ofertas Trafico"
         }
       }
     },
@@ -185018,6 +186021,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 5500.0,
+          "ptc": 3300.0,
+          "dinamica": 0.4,
+          "promo_nominal": "2do al 80% AMSTEL | Ofertas Trafico"
+        },
+        "2026-12-19": {
           "fleje": 5500.0,
           "ptc": 3300.0,
           "dinamica": 0.4,
@@ -187597,6 +188606,12 @@
           "ptc": 2460.0,
           "dinamica": 0.4,
           "promo_nominal": "40% CERVEZAS | Ecommerce"
+        },
+        "2026-12-19": {
+          "fleje": 4100.0,
+          "ptc": 2460.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% CERVEZAS | Ecommerce"
         }
       }
     },
@@ -187922,6 +188937,12 @@
           "promo_nominal": "2do al 70% ANDES | Ofertas Trafico"
         },
         "2026-12-18": {
+          "fleje": 3750.0,
+          "ptc": 2250.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% ANDES | Ofertas Trafico"
+        },
+        "2026-12-19": {
           "fleje": 3750.0,
           "ptc": 2250.0,
           "dinamica": 0.4,
@@ -188746,6 +189767,12 @@
           "ptc": 2460.0,
           "dinamica": 0.4,
           "promo_nominal": "40% CERVEZAS | Ecommerce"
+        },
+        "2026-12-19": {
+          "fleje": 4100.0,
+          "ptc": 2460.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% CERVEZAS | Ecommerce"
         }
       }
     },
@@ -189284,6 +190311,12 @@
           "ptc": 2437.5,
           "dinamica": 0.35,
           "promo_nominal": "2do al 70% ANDES | Ofertas Trafico"
+        },
+        "2026-12-19": {
+          "fleje": 3750.0,
+          "ptc": 2250.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% ANDES | Ofertas Trafico"
         }
       }
     },
@@ -189699,6 +190732,12 @@
           "promo_nominal": "2do al 80% BLUE MOON | Ofertas Internas"
         },
         "2026-12-18": {
+          "fleje": 6150.0,
+          "ptc": 3075.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 BLUE MOON | Ofertas Trafico"
+        },
+        "2026-12-19": {
           "fleje": 6150.0,
           "ptc": 3075.0,
           "dinamica": 0.5,
@@ -190280,6 +191319,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4250.0,
+          "ptc": 4250.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4250.0,
           "ptc": 4250.0,
           "dinamica": 0.0,
@@ -192434,6 +193479,12 @@
           "ptc": 4600.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4600.0,
+          "ptc": 2300.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 GROLSCH | Ofertas Trafico"
         }
       }
     },
@@ -194152,6 +195203,12 @@
           "promo_nominal": "2do al 70% IMPERIAL | Ofertas Internas"
         },
         "2026-12-18": {
+          "fleje": 4200.0,
+          "ptc": 2520.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% CERVEZAS | Ecommerce"
+        },
+        "2026-12-19": {
           "fleje": 4200.0,
           "ptc": 2520.0,
           "dinamica": 0.4,
@@ -197429,6 +198486,12 @@
           "ptc": 3900.0,
           "dinamica": 0.4,
           "promo_nominal": "40% CERVEZAS | Ecommerce"
+        },
+        "2026-12-19": {
+          "fleje": 6500.0,
+          "ptc": 3900.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% CERVEZAS | Ecommerce"
         }
       }
     },
@@ -198585,6 +199648,12 @@
           "ptc": 3240.0,
           "dinamica": 0.4,
           "promo_nominal": "40% CERVEZAS | Ecommerce"
+        },
+        "2026-12-19": {
+          "fleje": 5400.0,
+          "ptc": 3240.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% CERVEZAS | Ecommerce"
         }
       }
     },
@@ -199647,6 +200716,12 @@
           "promo_nominal": "30% IMPERIAL | Ofertas Internas"
         },
         "2026-12-18": {
+          "fleje": 6800.0,
+          "ptc": 4080.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% CERVEZAS | Ecommerce"
+        },
+        "2026-12-19": {
           "fleje": 6800.0,
           "ptc": 4080.0,
           "dinamica": 0.4,
@@ -206656,6 +207731,12 @@
           "ptc": 3930.0,
           "dinamica": 0.4,
           "promo_nominal": "40% STELLA ARTOIS | Ofertas Trafico"
+        },
+        "2026-12-19": {
+          "fleje": 6550.0,
+          "ptc": 3930.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% STELLA ARTOIS | Ofertas Trafico"
         }
       }
     },
@@ -207406,6 +208487,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3100.0,
+          "ptc": 3100.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3100.0,
           "ptc": 3100.0,
           "dinamica": 0.0,
@@ -252100,6 +253187,12 @@
           "ptc": 2501.85,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3849.0,
+          "ptc": 2501.85,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -252809,6 +253902,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4470.0,
+          "ptc": 2905.5,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 4470.0,
           "ptc": 2905.5,
           "dinamica": 0.35,
@@ -253526,6 +254625,12 @@
           "ptc": 3180.45,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 4893.0,
+          "ptc": 3180.45,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -254239,6 +255344,12 @@
           "ptc": 1911.0,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 2940.0,
+          "ptc": 1911.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -254948,6 +256059,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 2499.0,
+          "ptc": 1624.35,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 2499.0,
           "ptc": 1624.35,
           "dinamica": 0.35,
@@ -255670,6 +256787,12 @@
           "ptc": 2128.0,
           "dinamica": 0.5,
           "promo_nominal": "2x1"
+        },
+        "2026-12-19": {
+          "fleje": 4256.0,
+          "ptc": 2128.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1"
         }
       }
     },
@@ -256379,6 +257502,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 2404.0,
+          "ptc": 1562.6,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 2404.0,
           "ptc": 1562.6,
           "dinamica": 0.35,
@@ -257096,6 +258225,12 @@
           "ptc": 5235.75,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 8055.0,
+          "ptc": 5235.75,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -257809,6 +258944,12 @@
           "ptc": 2607.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 4345.0,
+          "ptc": 2607.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -258518,6 +259659,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 2800.0,
+          "ptc": 1820.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 2800.0,
           "ptc": 1820.0,
           "dinamica": 0.35,
@@ -259237,6 +260384,12 @@
           "ptc": 1755.0,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 2700.0,
+          "ptc": 1755.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -259946,6 +261099,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 4680.0,
+          "ptc": 3042.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 4680.0,
           "ptc": 3042.0,
           "dinamica": 0.35,
@@ -260663,6 +261822,12 @@
           "ptc": 2288.0,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3520.0,
+          "ptc": 2288.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -261372,6 +262537,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 7460.0,
+          "ptc": 4849.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 7460.0,
           "ptc": 4849.0,
           "dinamica": 0.35,
@@ -262090,6 +263261,12 @@
           "ptc": 1561.8,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 2603.0,
+          "ptc": 1561.8,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -262799,6 +263976,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 7266.0,
+          "ptc": 4359.6,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 7266.0,
           "ptc": 4359.6,
           "dinamica": 0.4,
@@ -263516,6 +264699,12 @@
           "ptc": 3600.0,
           "dinamica": 0.5,
           "promo_nominal": "2x1"
+        },
+        "2026-12-19": {
+          "fleje": 7200.0,
+          "ptc": 3600.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1"
         }
       }
     },
@@ -264225,6 +265414,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 6450.0,
+          "ptc": 4192.5,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 6450.0,
           "ptc": 4192.5,
           "dinamica": 0.35,
@@ -264942,6 +266137,12 @@
           "ptc": 4491.5,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 6910.0,
+          "ptc": 4491.5,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -265651,6 +266852,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 3970.0,
+          "ptc": 2580.5,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 3970.0,
           "ptc": 2580.5,
           "dinamica": 0.35,
@@ -266368,6 +267575,12 @@
           "ptc": 2431.0,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3740.0,
+          "ptc": 2431.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -267081,6 +268294,12 @@
           "ptc": 2288.0,
           "dinamica": 0.3065,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3299.0,
+          "ptc": 2288.0,
+          "dinamica": 0.3065,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -267790,6 +269009,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 1802.0,
+          "ptc": 1081.2,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 1802.0,
           "ptc": 1081.2,
           "dinamica": 0.4,
@@ -268508,6 +269733,12 @@
           "ptc": 1800.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3000.0,
+          "ptc": 1800.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -269221,6 +270452,12 @@
           "ptc": 2288.0,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3520.0,
+          "ptc": 2288.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -269930,6 +271167,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 4200.0,
+          "ptc": 2730.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 4200.0,
           "ptc": 2730.0,
           "dinamica": 0.35,
@@ -270648,6 +271891,12 @@
           "ptc": 1980.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3300.0,
+          "ptc": 1980.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -271357,6 +272606,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 19704.0,
+          "ptc": 12807.6,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 19704.0,
           "ptc": 12807.6,
           "dinamica": 0.35,
@@ -272074,6 +273329,12 @@
           "ptc": 5531.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 5531.0,
+          "ptc": 5531.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -272783,6 +274044,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 7588.0,
+          "ptc": 4932.2,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 7588.0,
           "ptc": 4932.2,
           "dinamica": 0.35,
@@ -273500,6 +274767,12 @@
           "ptc": 1244.1,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 1914.0,
+          "ptc": 1244.1,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -274209,6 +275482,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 5950.0,
+          "ptc": 3867.5,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 5950.0,
           "ptc": 3867.5,
           "dinamica": 0.35,
@@ -274926,6 +276205,12 @@
           "ptc": 2431.0,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3740.0,
+          "ptc": 2431.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -275635,6 +276920,12 @@
           "promo_nominal": "2x1"
         },
         "2026-12-18": {
+          "fleje": 5090.0,
+          "ptc": 2545.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1"
+        },
+        "2026-12-19": {
           "fleje": 5090.0,
           "ptc": 2545.0,
           "dinamica": 0.5,
@@ -276352,6 +277643,12 @@
           "ptc": 4932.2,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 7588.0,
+          "ptc": 4932.2,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -277061,6 +278358,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 3284.0,
+          "ptc": 2134.6,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 3284.0,
           "ptc": 2134.6,
           "dinamica": 0.35,
@@ -277778,6 +279081,12 @@
           "ptc": 2729.35,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 4199.0,
+          "ptc": 2729.35,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -278487,6 +279796,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 3740.0,
+          "ptc": 2431.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 3740.0,
           "ptc": 2431.0,
           "dinamica": 0.35,
@@ -279204,6 +280519,12 @@
           "ptc": 2288.0,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3520.0,
+          "ptc": 2288.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -279913,6 +281234,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 3966.0,
+          "ptc": 2379.6,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 3966.0,
           "ptc": 2379.6,
           "dinamica": 0.4,
@@ -280631,6 +281958,12 @@
           "ptc": 1800.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3000.0,
+          "ptc": 1800.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -281340,6 +282673,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 5000.0,
+          "ptc": 3250.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 5000.0,
           "ptc": 3250.0,
           "dinamica": 0.35,
@@ -282057,6 +283396,12 @@
           "ptc": 6277.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 6277.0,
+          "ptc": 3766.2,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -282767,6 +284112,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 3000.0,
+          "ptc": 1800.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 3000.0,
           "ptc": 1800.0,
           "dinamica": 0.4,
@@ -283484,6 +284835,12 @@
           "ptc": 3910.8,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 6518.0,
+          "ptc": 3910.8,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -284193,6 +285550,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 4461.0,
+          "ptc": 2676.6,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 4461.0,
           "ptc": 2676.6,
           "dinamica": 0.4,
@@ -284910,6 +286273,12 @@
           "ptc": 2234.5,
           "dinamica": 0.5,
           "promo_nominal": "2x1"
+        },
+        "2026-12-19": {
+          "fleje": 4469.0,
+          "ptc": 2234.5,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1"
         }
       }
     },
@@ -285619,6 +286988,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 4992.0,
+          "ptc": 3244.8,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 4992.0,
           "ptc": 3244.8,
           "dinamica": 0.35,
@@ -286336,6 +287711,12 @@
           "ptc": 2501.85,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3849.0,
+          "ptc": 2501.85,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -287045,6 +288426,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 7588.0,
+          "ptc": 4932.2,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 7588.0,
           "ptc": 4932.2,
           "dinamica": 0.35,
@@ -287763,6 +289150,12 @@
           "ptc": 1980.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3300.0,
+          "ptc": 1980.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -288472,6 +289865,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 5950.0,
+          "ptc": 3867.5,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 5950.0,
           "ptc": 3867.5,
           "dinamica": 0.35,
@@ -289190,6 +290589,12 @@
           "ptc": 2411.5,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3710.0,
+          "ptc": 2411.5,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -289899,6 +291304,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 7588.0,
+          "ptc": 4932.2,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 7588.0,
           "ptc": 4932.2,
           "dinamica": 0.35,
@@ -290616,6 +292027,12 @@
           "ptc": 2288.0,
           "dinamica": 0.3065,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3299.0,
+          "ptc": 2288.0,
+          "dinamica": 0.3065,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -291325,6 +292742,12 @@
           "promo_nominal": "2x1"
         },
         "2026-12-18": {
+          "fleje": 5630.0,
+          "ptc": 2815.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1"
+        },
+        "2026-12-19": {
           "fleje": 5630.0,
           "ptc": 2815.0,
           "dinamica": 0.5,
@@ -292042,6 +293465,12 @@
           "ptc": 1911.0,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 2940.0,
+          "ptc": 1911.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -292751,6 +294180,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 3395.0,
+          "ptc": 2037.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 3395.0,
           "ptc": 2037.0,
           "dinamica": 0.4,
@@ -293468,6 +294903,12 @@
           "ptc": 2288.0,
           "dinamica": 0.3065,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3299.0,
+          "ptc": 2288.0,
+          "dinamica": 0.3065,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -294177,6 +295618,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 4800.0,
+          "ptc": 3120.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 4800.0,
           "ptc": 3120.0,
           "dinamica": 0.35,
@@ -294894,6 +296341,12 @@
           "ptc": 2037.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3395.0,
+          "ptc": 2037.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -295603,6 +297056,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 4985.0,
+          "ptc": 3240.25,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 4985.0,
           "ptc": 3240.25,
           "dinamica": 0.35,
@@ -296320,6 +297779,12 @@
           "ptc": 2859.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 4765.0,
+          "ptc": 2859.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -297029,6 +298494,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 3740.0,
+          "ptc": 2431.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 3740.0,
           "ptc": 2431.0,
           "dinamica": 0.35,
@@ -297746,6 +299217,12 @@
           "ptc": 2697.5,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 4150.0,
+          "ptc": 2697.5,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -298455,6 +299932,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 4010.0,
+          "ptc": 2406.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 4010.0,
           "ptc": 2406.0,
           "dinamica": 0.4,
@@ -299172,6 +300655,12 @@
           "ptc": 2417.4,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 4029.0,
+          "ptc": 2417.4,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -299881,6 +301370,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 5218.0,
+          "ptc": 5218.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 5218.0,
           "ptc": 5218.0,
           "dinamica": 0.0,
@@ -300598,6 +302093,12 @@
           "ptc": 4095.0,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 6300.0,
+          "ptc": 4095.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -301307,6 +302808,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 3500.0,
+          "ptc": 2100.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 3500.0,
           "ptc": 2100.0,
           "dinamica": 0.4,
@@ -302025,6 +303532,12 @@
           "ptc": 2580.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 4300.0,
+          "ptc": 2580.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -302734,6 +304247,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 4985.0,
+          "ptc": 3240.25,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 4985.0,
           "ptc": 3240.25,
           "dinamica": 0.35,
@@ -303451,6 +304970,12 @@
           "ptc": 2502.5,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3850.0,
+          "ptc": 2502.5,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -304160,6 +305685,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 4765.0,
+          "ptc": 2859.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 4765.0,
           "ptc": 2859.0,
           "dinamica": 0.4,
@@ -304877,6 +306408,12 @@
           "ptc": 3217.5,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 4950.0,
+          "ptc": 3217.5,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -305586,6 +307123,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 3700.0,
+          "ptc": 2405.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 3700.0,
           "ptc": 2405.0,
           "dinamica": 0.35,
@@ -306304,6 +307847,12 @@
           "ptc": 2316.6,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3861.0,
+          "ptc": 2316.6,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -307013,6 +308562,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 4950.0,
+          "ptc": 3217.5,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 4950.0,
           "ptc": 3217.5,
           "dinamica": 0.35,
@@ -307730,6 +309285,12 @@
           "ptc": 2844.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 4740.0,
+          "ptc": 2844.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -308443,6 +310004,12 @@
           "ptc": 4491.5,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 6910.0,
+          "ptc": 4491.5,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -309152,6 +310719,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3841.0,
+          "ptc": 3841.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3841.0,
           "ptc": 3841.0,
           "dinamica": 0.0,
@@ -309870,6 +311443,12 @@
           "ptc": 2247.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3745.0,
+          "ptc": 2247.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -310580,6 +312159,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 3745.0,
+          "ptc": 2247.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 3745.0,
           "ptc": 2247.0,
           "dinamica": 0.4,
@@ -311298,6 +312883,12 @@
           "ptc": 2247.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3745.0,
+          "ptc": 2247.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -312008,6 +313599,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 3900.0,
+          "ptc": 2340.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 3900.0,
           "ptc": 2340.0,
           "dinamica": 0.4,
@@ -312725,6 +314322,12 @@
           "ptc": 2844.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 4740.0,
+          "ptc": 2844.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -313434,6 +315037,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 4740.0,
+          "ptc": 2844.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 4740.0,
           "ptc": 2844.0,
           "dinamica": 0.4,
@@ -314152,6 +315761,12 @@
           "ptc": 2177.4,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3629.0,
+          "ptc": 2177.4,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -314866,6 +316481,12 @@
           "ptc": 2586.6,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 4311.0,
+          "ptc": 2586.6,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -315575,6 +317196,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 5560.0,
+          "ptc": 3614.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 5560.0,
           "ptc": 3614.0,
           "dinamica": 0.35,
@@ -316293,6 +317920,12 @@
           "ptc": 2487.6,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 4146.0,
+          "ptc": 2487.6,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -317002,6 +318635,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 3395.0,
+          "ptc": 2037.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 3395.0,
           "ptc": 2037.0,
           "dinamica": 0.4,
@@ -317719,6 +319358,12 @@
           "ptc": 2417.4,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 4029.0,
+          "ptc": 2417.4,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -318428,6 +320073,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 5531.0,
+          "ptc": 5531.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 5531.0,
           "ptc": 5531.0,
           "dinamica": 0.0,
@@ -319145,6 +320796,12 @@
           "ptc": 3159.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 5265.0,
+          "ptc": 3159.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -319854,6 +321511,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 5924.0,
+          "ptc": 3554.4,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 5924.0,
           "ptc": 3554.4,
           "dinamica": 0.4,
@@ -320572,6 +322235,12 @@
           "ptc": 2177.4,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3629.0,
+          "ptc": 2177.4,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -321282,6 +322951,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 3900.0,
+          "ptc": 2340.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 3900.0,
           "ptc": 2340.0,
           "dinamica": 0.4,
@@ -322000,6 +323675,12 @@
           "ptc": 2340.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3900.0,
+          "ptc": 2340.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -322709,6 +324390,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4175.0,
+          "ptc": 4175.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4175.0,
           "ptc": 4175.0,
           "dinamica": 0.0,
@@ -323426,6 +325113,12 @@
           "ptc": 3766.2,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 6277.0,
+          "ptc": 3766.2,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -324135,6 +325828,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 25432.0,
+          "ptc": 15259.2,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 25432.0,
           "ptc": 15259.2,
           "dinamica": 0.4,
@@ -324852,6 +326551,12 @@
           "ptc": 4095.0,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 6300.0,
+          "ptc": 4095.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -325565,6 +327270,12 @@
           "ptc": 2844.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 4740.0,
+          "ptc": 2844.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -326274,6 +327985,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 4407.0,
+          "ptc": 2644.2,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 4407.0,
           "ptc": 2644.2,
           "dinamica": 0.4,
@@ -326992,6 +328709,12 @@
           "ptc": 2586.6,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 4311.0,
+          "ptc": 2586.6,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -327701,6 +329424,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 4740.0,
+          "ptc": 2844.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 4740.0,
           "ptc": 2844.0,
           "dinamica": 0.4,
@@ -328418,6 +330147,12 @@
           "ptc": 12606.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 21010.0,
+          "ptc": 12606.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -329127,6 +330862,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 4290.0,
+          "ptc": 2574.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 4290.0,
           "ptc": 2574.0,
           "dinamica": 0.4,
@@ -329844,6 +331585,12 @@
           "ptc": 4900.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4900.0,
+          "ptc": 4900.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -330553,6 +332300,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 4765.0,
+          "ptc": 2859.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 4765.0,
           "ptc": 2859.0,
           "dinamica": 0.4,
@@ -331270,6 +333023,12 @@
           "ptc": 2604.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 4340.0,
+          "ptc": 2604.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -331979,6 +333738,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 13290.0,
+          "ptc": 7974.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 13290.0,
           "ptc": 7974.0,
           "dinamica": 0.4,
@@ -332696,6 +334461,12 @@
           "ptc": 4175.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4175.0,
+          "ptc": 4175.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -333409,6 +335180,12 @@
           "ptc": 2604.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 4340.0,
+          "ptc": 2604.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -334118,6 +335895,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 4340.0,
+          "ptc": 2604.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 4340.0,
           "ptc": 2604.0,
           "dinamica": 0.4,
@@ -334836,6 +336619,12 @@
           "ptc": 2340.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3900.0,
+          "ptc": 2340.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -335545,6 +337334,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 7829.0,
+          "ptc": 7829.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 7829.0,
           "ptc": 7829.0,
           "dinamica": 0.0,
@@ -336262,6 +338057,12 @@
           "ptc": 2994.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 4990.0,
+          "ptc": 2994.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -336971,6 +338772,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 3787.0,
+          "ptc": 2272.2,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 3787.0,
           "ptc": 2272.2,
           "dinamica": 0.4,
@@ -337688,6 +339495,12 @@
           "ptc": 7129.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 7129.0,
+          "ptc": 7129.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -338397,6 +340210,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 6400.0,
+          "ptc": 4160.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 6400.0,
           "ptc": 4160.0,
           "dinamica": 0.35,
@@ -339114,6 +340933,12 @@
           "ptc": 6739.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 6739.0,
+          "ptc": 6739.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -339823,6 +341648,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 8549.0,
+          "ptc": 8549.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 8549.0,
           "ptc": 8549.0,
           "dinamica": 0.0,
@@ -340541,6 +342372,12 @@
           "ptc": 7489.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 7489.0,
+          "ptc": 7489.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -341254,6 +343091,12 @@
           "ptc": 9159.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 9159.0,
+          "ptc": 9159.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -341963,6 +343806,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 5000.0,
+          "ptc": 5000.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 5000.0,
           "ptc": 5000.0,
           "dinamica": 0.0,
@@ -342884,6 +344733,12 @@
           "ptc": 6000.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 6000.0,
+          "ptc": 6000.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -343638,6 +345493,12 @@
           "ptc": 5109.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 5109.0,
+          "ptc": 5109.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -344364,6 +346225,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 2300.0,
+          "ptc": 2300.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 2300.0,
           "ptc": 2300.0,
           "dinamica": 0.0,
@@ -345128,6 +346995,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4400.0,
+          "ptc": 4400.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4400.0,
           "ptc": 4400.0,
           "dinamica": 0.0,
@@ -345913,6 +347786,12 @@
           "ptc": 1830.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 1830.0,
+          "ptc": 1830.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -346669,6 +348548,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3500.0,
+          "ptc": 3500.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3500.0,
           "ptc": 3500.0,
           "dinamica": 0.0,
@@ -347488,6 +349373,12 @@
           "ptc": 4400.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4400.0,
+          "ptc": 4400.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -347751,6 +349642,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 3750.0,
+          "ptc": 2250.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 3750.0,
           "ptc": 2250.0,
           "dinamica": 0.4,
@@ -348468,6 +350365,12 @@
           "ptc": 3180.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3180.0,
+          "ptc": 3180.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -348918,6 +350821,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 3750.0,
+          "ptc": 2250.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 3750.0,
           "ptc": 2250.0,
           "dinamica": 0.4,
@@ -349703,6 +351612,12 @@
           "ptc": 3555.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3555.0,
+          "ptc": 3555.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -350463,6 +352378,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 2461.0,
+          "ptc": 2461.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 2461.0,
           "ptc": 2461.0,
           "dinamica": 0.0,
@@ -351384,6 +353305,12 @@
           "ptc": 4400.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4400.0,
+          "ptc": 4400.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -352148,6 +354075,12 @@
           "ptc": 4420.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4420.0,
+          "ptc": 4420.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -352857,6 +354790,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 6390.0,
+          "ptc": 3834.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 6390.0,
           "ptc": 3834.0,
           "dinamica": 0.4,
@@ -353592,6 +355531,12 @@
           "ptc": 3521.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3521.0,
+          "ptc": 2112.6,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -354373,6 +356318,12 @@
           "ptc": 5000.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 5000.0,
+          "ptc": 5000.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -355103,6 +357054,12 @@
           "ptc": 1830.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 1830.0,
+          "ptc": 1830.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -355642,6 +357599,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 7190.0,
+          "ptc": 4314.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 7190.0,
           "ptc": 4314.0,
           "dinamica": 0.4,
@@ -356355,6 +358318,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4400.0,
+          "ptc": 4400.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4400.0,
           "ptc": 4400.0,
           "dinamica": 0.0,
@@ -357089,6 +359058,12 @@
           "ptc": 4725.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4725.0,
+          "ptc": 4725.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -357301,6 +359276,12 @@
           "ptc": 290.55,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 447.0,
+          "ptc": 290.55,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -357394,6 +359375,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 1649.0,
+          "ptc": 989.4,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 1649.0,
           "ptc": 989.4,
           "dinamica": 0.4,
@@ -358107,6 +360094,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3300.0,
+          "ptc": 3300.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3300.0,
           "ptc": 3300.0,
           "dinamica": 0.0,
@@ -358892,6 +360885,12 @@
           "ptc": 4055.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4055.0,
+          "ptc": 4055.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -359673,6 +361672,12 @@
           "ptc": 3586.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3586.0,
+          "ptc": 3586.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -360450,6 +362455,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 6200.0,
+          "ptc": 6200.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 6200.0,
           "ptc": 6200.0,
           "dinamica": 0.0,
@@ -361284,6 +363295,12 @@
           "ptc": 6200.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 6200.0,
+          "ptc": 6200.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -361993,6 +364010,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4423.0,
+          "ptc": 4423.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4423.0,
           "ptc": 4423.0,
           "dinamica": 0.0,
@@ -362795,6 +364818,12 @@
           "ptc": 2650.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 2650.0,
+          "ptc": 2650.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -363593,6 +365622,12 @@
           "ptc": 4450.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4450.0,
+          "ptc": 4450.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -364323,6 +366358,12 @@
           "ptc": 4420.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4420.0,
+          "ptc": 4420.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -365036,6 +367077,12 @@
           "ptc": 3714.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 6190.0,
+          "ptc": 3714.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -365745,6 +367792,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 2800.0,
+          "ptc": 2800.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 2800.0,
           "ptc": 2800.0,
           "dinamica": 0.0,
@@ -366598,6 +368651,12 @@
           "ptc": 3961.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3961.0,
+          "ptc": 3961.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -367188,6 +369247,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 7190.0,
+          "ptc": 4314.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 7190.0,
           "ptc": 4314.0,
           "dinamica": 0.4,
@@ -368313,6 +370378,12 @@
           "ptc": 4450.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4450.0,
+          "ptc": 4450.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -368819,6 +370890,12 @@
           "ptc": 1358.5,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 2090.0,
+          "ptc": 1358.5,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -369306,6 +371383,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 1340.0,
+          "ptc": 871.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 1340.0,
           "ptc": 871.0,
           "dinamica": 0.35,
@@ -370275,6 +372358,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 5500.0,
+          "ptc": 5500.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 5500.0,
           "ptc": 5500.0,
           "dinamica": 0.0,
@@ -378192,6 +380281,12 @@
           "ptc": 2844.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 4740.0,
+          "ptc": 2844.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -378899,6 +380994,12 @@
           "ptc": 1102.0,
           "dinamica": 0.5,
           "promo_nominal": "50%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 2204.0,
+          "ptc": 1102.0,
+          "dinamica": 0.5,
+          "promo_nominal": "50%Dto"
         }
       }
     },
@@ -379284,6 +381385,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 1550.0,
+          "ptc": 1007.5,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 1550.0,
           "ptc": 1007.5,
           "dinamica": 0.35,
@@ -379996,6 +382103,12 @@
           "ptc": 2580.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 4300.0,
+          "ptc": 2580.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -380700,6 +382813,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 3000.0,
+          "ptc": 1800.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 3000.0,
           "ptc": 1800.0,
           "dinamica": 0.4,
@@ -381411,6 +383530,12 @@
           "ptc": 1194.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 1990.0,
+          "ptc": 1194.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -382114,6 +384239,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 2625.0,
+          "ptc": 1706.25,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 2625.0,
           "ptc": 1706.25,
           "dinamica": 0.35,
@@ -382825,6 +384956,12 @@
           "ptc": 4927.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4927.0,
+          "ptc": 2956.2,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -383372,6 +385509,12 @@
           "promo_nominal": "4x2"
         },
         "2026-12-18": {
+          "fleje": 3900.0,
+          "ptc": 1950.0,
+          "dinamica": 0.5,
+          "promo_nominal": "4x2"
+        },
+        "2026-12-19": {
           "fleje": 3900.0,
           "ptc": 1950.0,
           "dinamica": 0.5,
@@ -384083,6 +386226,12 @@
           "ptc": 1820.0,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 2800.0,
+          "ptc": 1820.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -384790,6 +386939,12 @@
           "ptc": 3744.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3744.0,
+          "ptc": 2246.4,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -385493,6 +387648,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 3521.0,
+          "ptc": 2112.6,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 3521.0,
           "ptc": 2112.6,
           "dinamica": 0.4,
@@ -386204,6 +388365,12 @@
           "ptc": 2572.8,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 4288.0,
+          "ptc": 2572.8,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -386911,6 +389078,12 @@
           "ptc": 3093.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3093.0,
+          "ptc": 3093.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -387614,6 +389787,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 4340.0,
+          "ptc": 2604.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 4340.0,
           "ptc": 2604.0,
           "dinamica": 0.4,
@@ -388326,6 +390505,12 @@
           "ptc": 2340.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3900.0,
+          "ptc": 2340.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -389029,6 +391214,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 4015.0,
+          "ptc": 2409.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 4015.0,
           "ptc": 2409.0,
           "dinamica": 0.4,
@@ -390183,6 +392374,12 @@
           "ptc": 3467.75,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 5335.0,
+          "ptc": 3467.75,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -390886,6 +393083,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 3650.0,
+          "ptc": 2372.5,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 3650.0,
           "ptc": 2372.5,
           "dinamica": 0.35,
@@ -391597,6 +393800,12 @@
           "ptc": 3250.0,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 5000.0,
+          "ptc": 3250.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -392300,6 +394509,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 3284.0,
+          "ptc": 2134.6,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 3284.0,
           "ptc": 2134.6,
           "dinamica": 0.35,
@@ -393011,6 +395226,12 @@
           "ptc": 2246.4,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3744.0,
+          "ptc": 2246.4,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -393714,6 +395935,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 3744.0,
+          "ptc": 2246.4,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 3744.0,
           "ptc": 2246.4,
           "dinamica": 0.4,
@@ -394425,6 +396652,12 @@
           "ptc": 3215.4,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 5359.0,
+          "ptc": 3215.4,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -395128,6 +397361,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 5335.0,
+          "ptc": 3467.75,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 5335.0,
           "ptc": 3467.75,
           "dinamica": 0.35,
@@ -395839,6 +398078,12 @@
           "ptc": 4199.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4199.0,
+          "ptc": 2519.4,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -396542,6 +398787,12 @@
           "promo_nominal": "4x2"
         },
         "2026-12-18": {
+          "fleje": 3400.0,
+          "ptc": 1700.0,
+          "dinamica": 0.5,
+          "promo_nominal": "4x2"
+        },
+        "2026-12-19": {
           "fleje": 3400.0,
           "ptc": 1700.0,
           "dinamica": 0.5,
@@ -397253,6 +399504,12 @@
           "ptc": 3814.8,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 6358.0,
+          "ptc": 3814.8,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -397956,6 +400213,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 4931.0,
+          "ptc": 2958.6,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 4931.0,
           "ptc": 2958.6,
           "dinamica": 0.4,
@@ -398667,6 +400930,12 @@
           "ptc": 7590.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 7590.0,
+          "ptc": 7590.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -399370,6 +401639,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 5335.0,
+          "ptc": 3467.75,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 5335.0,
           "ptc": 3467.75,
           "dinamica": 0.35,
@@ -400380,6 +402655,12 @@
           "ptc": 1680.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 2800.0,
+          "ptc": 1680.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -401083,6 +403364,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 75990.0,
+          "ptc": 45594.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 75990.0,
           "ptc": 45594.0,
           "dinamica": 0.4,
@@ -401794,6 +404081,12 @@
           "ptc": 7329.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 7329.0,
+          "ptc": 7329.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -402497,6 +404790,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3500.0,
+          "ptc": 3500.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3500.0,
           "ptc": 3500.0,
           "dinamica": 0.0,
@@ -403208,6 +405507,12 @@
           "ptc": 3474.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 5790.0,
+          "ptc": 3474.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -403911,6 +406216,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 2215.0,
+          "ptc": 2215.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 2215.0,
           "ptc": 2215.0,
           "dinamica": 0.0,
@@ -404622,6 +406933,12 @@
           "ptc": 1890.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 3150.0,
+          "ptc": 1890.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -405325,6 +407642,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3709.0,
+          "ptc": 3709.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3709.0,
           "ptc": 3709.0,
           "dinamica": 0.0,
@@ -406036,6 +408359,12 @@
           "ptc": 4770.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4770.0,
+          "ptc": 4770.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -406739,6 +409068,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 2680.0,
+          "ptc": 1608.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 2680.0,
           "ptc": 1608.0,
           "dinamica": 0.4,
@@ -407450,6 +409785,12 @@
           "ptc": 1608.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 2680.0,
+          "ptc": 1608.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -408157,6 +410498,12 @@
           "ptc": 4433.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4433.0,
+          "ptc": 4433.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -408854,6 +411201,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 4288.0,
+          "ptc": 2572.8,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 4288.0,
           "ptc": 2572.8,
           "dinamica": 0.4,
@@ -409565,6 +411918,12 @@
           "ptc": 2604.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 4340.0,
+          "ptc": 2604.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -410248,6 +412607,12 @@
           "ptc": 3500.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3500.0,
+          "ptc": 3500.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -410914,6 +413279,12 @@
           "ptc": 2665.0,
           "dinamica": 0.5,
           "promo_nominal": "2x1 Max 48 unidades Combinable PATAGONIA"
+        },
+        "2026-12-19": {
+          "fleje": 5330.0,
+          "ptc": 2665.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 Max 48 unidades Combinable PATAGONIA"
         }
       }
     },
@@ -411551,6 +413922,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4300.0,
+          "ptc": 4300.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4300.0,
           "ptc": 4300.0,
           "dinamica": 0.0,
@@ -412238,6 +414615,12 @@
           "ptc": 2700.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 2700.0,
+          "ptc": 2700.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -412921,6 +415304,12 @@
           "ptc": 2400.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 2400.0,
+          "ptc": 2400.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -413528,6 +415917,12 @@
           "ptc": 3650.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3500.0,
+          "ptc": 2275.0,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% PAMPA BREWING | Ofertas Trafico"
         }
       }
     },
@@ -444600,6 +446995,12 @@
           "ptc": 2059.33,
           "dinamica": 0.3333,
           "promo_nominal": "3x2 Max 48 unidades Combinable BUDWEISER"
+        },
+        "2026-12-19": {
+          "fleje": 3089.0,
+          "ptc": 2059.33,
+          "dinamica": 0.3333,
+          "promo_nominal": "3x2 Max 48 unidades Combinable BUDWEISER"
         }
       }
     },
@@ -445153,6 +447554,12 @@
           "promo_nominal": "2do al 50% Max 48 unidades Combinable MICHELOB"
         },
         "2026-12-18": {
+          "fleje": 3285.0,
+          "ptc": 2463.75,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable MICHELOB"
+        },
+        "2026-12-19": {
           "fleje": 3285.0,
           "ptc": 2463.75,
           "dinamica": 0.25,
@@ -446501,6 +448908,12 @@
           "ptc": 3200.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3000.0,
+          "ptc": 3000.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -447156,6 +449569,12 @@
           "promo_nominal": "3x2 Max 48 unidades Combinable BRAHMA"
         },
         "2026-12-18": {
+          "fleje": 4989.0,
+          "ptc": 3741.75,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable BRAHMA"
+        },
+        "2026-12-19": {
           "fleje": 4989.0,
           "ptc": 3741.75,
           "dinamica": 0.25,
@@ -447819,6 +450238,12 @@
           "ptc": 3573.75,
           "dinamica": 0.25,
           "promo_nominal": "2do al 50% Max 48 unidades Combinable QUILMES"
+        },
+        "2026-12-19": {
+          "fleje": 4765.0,
+          "ptc": 3573.75,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable QUILMES"
         }
       }
     },
@@ -448186,6 +450611,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 5500.0,
+          "ptc": 5500.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 5500.0,
           "ptc": 5500.0,
           "dinamica": 0.0,
@@ -448839,6 +451270,12 @@
           "promo_nominal": "2do al 50% Max 48 unidades Combinable QUILMES"
         },
         "2026-12-18": {
+          "fleje": 3800.0,
+          "ptc": 2850.0,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable QUILMES"
+        },
+        "2026-12-19": {
           "fleje": 3800.0,
           "ptc": 2850.0,
           "dinamica": 0.25,
@@ -450023,6 +452460,12 @@
           "ptc": 7100.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 7100.0,
+          "ptc": 7100.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -450570,6 +453013,12 @@
           "promo_nominal": "2do al 50% Max 48 unidades Combinable QUILMES"
         },
         "2026-12-18": {
+          "fleje": 2800.0,
+          "ptc": 2100.0,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable QUILMES"
+        },
+        "2026-12-19": {
           "fleje": 2800.0,
           "ptc": 2100.0,
           "dinamica": 0.25,
@@ -456142,6 +458591,12 @@
           "ptc": 1820.0,
           "dinamica": 0.35,
           "promo_nominal": "35% QUILMES | Ofertas Trafico"
+        },
+        "2026-12-19": {
+          "fleje": 2800.0,
+          "ptc": 1820.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35% QUILMES | Ofertas Trafico"
         }
       }
     },
@@ -457100,6 +459555,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 5400.0,
+          "ptc": 3240.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% CERVEZAS | Ecommerce"
+        },
+        "2026-12-19": {
           "fleje": 5400.0,
           "ptc": 3240.0,
           "dinamica": 0.4,
@@ -459623,6 +462084,12 @@
           "ptc": 2808.75,
           "dinamica": 0.25,
           "promo_nominal": "2do al 50% Max 48 unidades Combinable ANDES"
+        },
+        "2026-12-19": {
+          "fleje": 3745.0,
+          "ptc": 2808.75,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable ANDES"
         }
       }
     },
@@ -460254,6 +462721,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3900.0,
+          "ptc": 3900.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3900.0,
           "ptc": 3900.0,
           "dinamica": 0.0,
@@ -464040,6 +466513,12 @@
           "ptc": 2825.0,
           "dinamica": 0.5,
           "promo_nominal": "2x1 BLUE MOON | Ofertas Trafico"
+        },
+        "2026-12-19": {
+          "fleje": 5650.0,
+          "ptc": 2825.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 BLUE MOON | Ofertas Trafico"
         }
       }
     },
@@ -465790,6 +468269,12 @@
           "ptc": 4250.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4250.0,
+          "ptc": 4250.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -466486,6 +468971,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 7200.0,
+          "ptc": 7200.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 7200.0,
           "ptc": 7200.0,
           "dinamica": 0.0,
@@ -470679,6 +473170,12 @@
           "ptc": 3100.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3100.0,
+          "ptc": 3100.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -471655,6 +474152,12 @@
           "ptc": 2808.75,
           "dinamica": 0.25,
           "promo_nominal": "2do al 50% Max 48 unidades Combinable ANDES"
+        },
+        "2026-12-19": {
+          "fleje": 3745.0,
+          "ptc": 2808.75,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable ANDES"
         }
       }
     },
@@ -472478,6 +474981,12 @@
           "ptc": 5950.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 5600.0,
+          "ptc": 5600.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -473108,6 +475617,12 @@
           "ptc": 6400.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 6400.0,
+          "ptc": 6400.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -473672,6 +476187,12 @@
           "promo_nominal": "3x2 Max 48 unidades Combinable BRAHMA"
         },
         "2026-12-18": {
+          "fleje": 2945.0,
+          "ptc": 2208.75,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable BRAHMA"
+        },
+        "2026-12-19": {
           "fleje": 2945.0,
           "ptc": 2208.75,
           "dinamica": 0.25,
@@ -474272,6 +476793,12 @@
           "ptc": 5330.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 5330.0,
+          "ptc": 5330.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -474793,6 +477320,12 @@
           "ptc": 2365.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 2365.0,
+          "ptc": 1419.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -475370,6 +477903,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4340.0,
+          "ptc": 2590.0,
+          "dinamica": 0.4032,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4340.0,
           "ptc": 2590.0,
           "dinamica": 0.4032,
@@ -477491,6 +480030,12 @@
           "ptc": 1500.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 1500.0,
+          "ptc": 1500.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -478044,6 +480589,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 6400.0,
+          "ptc": 6400.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 6400.0,
           "ptc": 6400.0,
           "dinamica": 0.0,
@@ -478741,6 +481292,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3700.0,
+          "ptc": 3700.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3700.0,
           "ptc": 3700.0,
           "dinamica": 0.0,
@@ -480445,6 +483002,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 2830.0,
+          "ptc": 2830.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 2830.0,
           "ptc": 2830.0,
           "dinamica": 0.0,
@@ -483565,6 +486128,12 @@
           "ptc": 1700.0,
           "dinamica": 0.5,
           "promo_nominal": "4x2"
+        },
+        "2026-12-19": {
+          "fleje": 3400.0,
+          "ptc": 1700.0,
+          "dinamica": 0.5,
+          "promo_nominal": "4x2"
         }
       }
     },
@@ -485803,6 +488372,12 @@
           "ptc": 2135.25,
           "dinamica": 0.35,
           "promo_nominal": "2do al 70% Max 48 unidades Combinable FLYING FISH"
+        },
+        "2026-12-19": {
+          "fleje": 3285.0,
+          "ptc": 2135.25,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% Max 48 unidades Combinable FLYING FISH"
         }
       }
     },
@@ -486242,6 +488817,12 @@
           "promo_nominal": "2do al 50% Max 48 unidades Combinable QUILMES"
         },
         "2026-12-18": {
+          "fleje": 3725.0,
+          "ptc": 2793.75,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable QUILMES"
+        },
+        "2026-12-19": {
           "fleje": 3725.0,
           "ptc": 2793.75,
           "dinamica": 0.25,
@@ -489875,6 +492456,12 @@
           "ptc": 2135.25,
           "dinamica": 0.35,
           "promo_nominal": "2do al 70% Max 48 unidades Combinable FLYING FISH"
+        },
+        "2026-12-19": {
+          "fleje": 3285.0,
+          "ptc": 2135.25,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% Max 48 unidades Combinable FLYING FISH"
         }
       }
     },
@@ -491754,6 +494341,12 @@
           "ptc": 3900.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3800.0,
+          "ptc": 3800.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -492193,6 +494786,12 @@
           "promo_nominal": "3x2 Max 48 unidades Combinable BRAHMA"
         },
         "2026-12-18": {
+          "fleje": 2945.0,
+          "ptc": 1914.25,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% Max 48 unidades Combinable BRAHMA"
+        },
+        "2026-12-19": {
           "fleje": 2945.0,
           "ptc": 1914.25,
           "dinamica": 0.35,
@@ -493646,6 +496245,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 5150.0,
+          "ptc": 5150.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 5150.0,
           "ptc": 5150.0,
           "dinamica": 0.0,
@@ -497041,6 +499646,12 @@
           "ptc": 13740.0,
           "dinamica": 0.4,
           "promo_nominal": "2do al 80% SALTA | Ofertas Trafico"
+        },
+        "2026-12-19": {
+          "fleje": 22900.0,
+          "ptc": 13740.0,
+          "dinamica": 0.4,
+          "promo_nominal": "2do al 80% SALTA | Ofertas Trafico"
         }
       }
     },
@@ -497438,6 +500049,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 9300.0,
+          "ptc": 9300.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 9300.0,
           "ptc": 9300.0,
           "dinamica": 0.0,
@@ -497843,6 +500460,12 @@
           "ptc": 9300.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 9300.0,
+          "ptc": 9300.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -498240,6 +500863,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3900.0,
+          "ptc": 3900.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3900.0,
           "ptc": 3900.0,
           "dinamica": 0.0,
@@ -498645,6 +501274,12 @@
           "ptc": 3900.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3900.0,
+          "ptc": 3900.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -499046,6 +501681,12 @@
           "ptc": 6800.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 6800.0,
+          "ptc": 6800.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -499355,6 +501996,12 @@
         "2026-12-18": {
           "fleje": 3500.0,
           "ptc": 3500.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3300.0,
+          "ptc": 3300.0,
           "dinamica": 0.0,
           "promo_nominal": ""
         }
@@ -501223,6 +503870,12 @@
           "ptc": 1911.0,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 2940.0,
+          "ptc": 1911.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -501602,6 +504255,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3000.0,
+          "ptc": 2700.0,
+          "dinamica": 0.1,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3000.0,
           "ptc": 2700.0,
           "dinamica": 0.1,
@@ -502571,6 +505230,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3900.0,
+          "ptc": 3900.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3900.0,
           "ptc": 3900.0,
           "dinamica": 0.0,
@@ -503926,6 +506591,12 @@
           "ptc": 11830.0,
           "dinamica": 0.35,
           "promo_nominal": "2do al 70% MICHELOB | Ofertas Trafico"
+        },
+        "2026-12-19": {
+          "fleje": 18200.0,
+          "ptc": 11830.0,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% MICHELOB | Ofertas Trafico"
         }
       }
     },
@@ -504263,6 +506934,12 @@
           "promo_nominal": "2do al 70% Max 48 unidades Combinable MICHELOB"
         },
         "2026-12-18": {
+          "fleje": 4545.0,
+          "ptc": 3408.75,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable MICHELOB"
+        },
+        "2026-12-19": {
           "fleje": 4545.0,
           "ptc": 3408.75,
           "dinamica": 0.25,
@@ -505880,6 +508557,12 @@
           "ptc": 2040.0,
           "dinamica": 0.4,
           "promo_nominal": "40% STONES | Ofertas Internas"
+        },
+        "2026-12-19": {
+          "fleje": 3400.0,
+          "ptc": 2040.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% STONES | Ofertas Internas"
         }
       }
     },
@@ -506175,6 +508858,12 @@
           "promo_nominal": "40% STONES | Ofertas Internas"
         },
         "2026-12-18": {
+          "fleje": 3400.0,
+          "ptc": 2040.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% STONES | Ofertas Internas"
+        },
+        "2026-12-19": {
           "fleje": 3400.0,
           "ptc": 2040.0,
           "dinamica": 0.4,
@@ -506480,6 +509169,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3250.0,
+          "ptc": 1950.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% CERVEZAS | Ecommerce"
+        },
+        "2026-12-19": {
           "fleje": 3250.0,
           "ptc": 1950.0,
           "dinamica": 0.4,
@@ -507148,6 +509843,12 @@
           "ptc": 1914.9,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 2946.0,
+          "ptc": 1914.9,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -507497,6 +510198,12 @@
           "promo_nominal": "4x2"
         },
         "2026-12-18": {
+          "fleje": 3900.0,
+          "ptc": 1950.0,
+          "dinamica": 0.5,
+          "promo_nominal": "4x2"
+        },
+        "2026-12-19": {
           "fleje": 3900.0,
           "ptc": 1950.0,
           "dinamica": 0.5,
@@ -507854,6 +510561,12 @@
           "ptc": 1914.9,
           "dinamica": 0.35,
           "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 2946.0,
+          "ptc": 1914.9,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
         }
       }
     },
@@ -508203,6 +510916,12 @@
           "promo_nominal": "35%Dto"
         },
         "2026-12-18": {
+          "fleje": 4545.0,
+          "ptc": 2954.25,
+          "dinamica": 0.35,
+          "promo_nominal": "35%Dto"
+        },
+        "2026-12-19": {
           "fleje": 4545.0,
           "ptc": 2954.25,
           "dinamica": 0.35,
@@ -508560,6 +511279,12 @@
           "ptc": 3284.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3284.0,
+          "ptc": 3284.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -508913,6 +511638,12 @@
           "ptc": 3284.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3284.0,
+          "ptc": 3284.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -509256,6 +511987,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 2940.0,
+          "ptc": 2940.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 2940.0,
           "ptc": 2940.0,
           "dinamica": 0.0,
@@ -509607,6 +512344,12 @@
           "ptc": 3280.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3280.0,
+          "ptc": 3280.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -509950,6 +512693,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3280.0,
+          "ptc": 3280.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3280.0,
           "ptc": 3280.0,
           "dinamica": 0.0,
@@ -510301,6 +513050,12 @@
           "ptc": 2940.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 2940.0,
+          "ptc": 2940.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -510644,6 +513399,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 2800.0,
+          "ptc": 2800.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 2800.0,
           "ptc": 2800.0,
           "dinamica": 0.0,
@@ -510995,6 +513756,12 @@
           "ptc": 1050.0,
           "dinamica": 0.467,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 1970.0,
+          "ptc": 1050.0,
+          "dinamica": 0.467,
+          "promo_nominal": ""
         }
       }
     },
@@ -511242,6 +514009,12 @@
           "promo_nominal": "2do al 70% STELLA ARTOIS | Ofertas Trafico"
         },
         "2026-12-18": {
+          "fleje": 4450.0,
+          "ptc": 2225.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 STELLA ARTOIS | Ofertas Trafico"
+        },
+        "2026-12-19": {
           "fleje": 4450.0,
           "ptc": 2225.0,
           "dinamica": 0.5,
@@ -511730,6 +514503,12 @@
           "ptc": 50000.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 50000.0,
+          "ptc": 50000.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -512025,6 +514804,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 50000.0,
+          "ptc": 50000.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 50000.0,
           "ptc": 50000.0,
           "dinamica": 0.0,
@@ -515618,6 +518403,12 @@
           "ptc": 2130.0,
           "dinamica": 0.4,
           "promo_nominal": "40% ANDES | Ofertas Trafico"
+        },
+        "2026-12-19": {
+          "fleje": 3550.0,
+          "ptc": 2130.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% ANDES | Ofertas Trafico"
         }
       }
     },
@@ -515841,6 +518632,12 @@
           "promo_nominal": "2do al 50% Max 48 unidades Combinable CORONA"
         },
         "2026-12-18": {
+          "fleje": 5000.0,
+          "ptc": 3333.33,
+          "dinamica": 0.3333,
+          "promo_nominal": "3x2 Max 48 unidades Combinable CORONA"
+        },
+        "2026-12-19": {
           "fleje": 5000.0,
           "ptc": 3333.33,
           "dinamica": 0.3333,
@@ -516855,6 +519652,12 @@
           "ptc": 3900.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 3900.0,
+          "ptc": 3900.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -517114,6 +519917,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 10490.0,
+          "ptc": 6294.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 10490.0,
           "ptc": 6294.0,
           "dinamica": 0.4,
@@ -517381,6 +520190,12 @@
           "ptc": 5994.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 9990.0,
+          "ptc": 5994.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -517628,6 +520443,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3100.0,
+          "ptc": 3100.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3100.0,
           "ptc": 3100.0,
           "dinamica": 0.0,
@@ -522183,6 +525004,12 @@
           "ptc": 2489.5,
           "dinamica": 0.35,
           "promo_nominal": "2do al 70% QUILMES | Ofertas Trafico"
+        },
+        "2026-12-19": {
+          "fleje": 3830.0,
+          "ptc": 2489.5,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% QUILMES | Ofertas Trafico"
         }
       }
     },
@@ -523227,6 +526054,12 @@
           "ptc": 3800.0,
           "dinamica": 0.5,
           "promo_nominal": "2x1 PATAGONIA | Ofertas Trafico"
+        },
+        "2026-12-19": {
+          "fleje": 7600.0,
+          "ptc": 3800.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 PATAGONIA | Ofertas Trafico"
         }
       }
     },
@@ -523984,6 +526817,12 @@
           "ptc": 2145.0,
           "dinamica": 0.35,
           "promo_nominal": "2do al 70% MICHELOB | Ofertas Trafico"
+        },
+        "2026-12-19": {
+          "fleje": 3300.0,
+          "ptc": 2145.0,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% MICHELOB | Ofertas Trafico"
         }
       }
     },
@@ -524165,6 +527004,12 @@
           "promo_nominal": "35% PATAGONIA | Ofertas Internas"
         },
         "2026-12-18": {
+          "fleje": 5350.0,
+          "ptc": 2675.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 PATAGONIA | Ofertas Trafico"
+        },
+        "2026-12-19": {
           "fleje": 5350.0,
           "ptc": 2675.0,
           "dinamica": 0.5,
@@ -524647,6 +527492,12 @@
           "promo_nominal": "2do al 70% ANDES | Ofertas Trafico"
         },
         "2026-12-18": {
+          "fleje": 21150.0,
+          "ptc": 12690.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% ANDES | Ofertas Trafico"
+        },
+        "2026-12-19": {
           "fleje": 21150.0,
           "ptc": 12690.0,
           "dinamica": 0.4,
@@ -525229,6 +528080,12 @@
           "ptc": 11600.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 11600.0,
+          "ptc": 11600.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -525410,6 +528267,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 13200.0,
+          "ptc": 13200.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 13200.0,
           "ptc": 13200.0,
           "dinamica": 0.0,
@@ -528641,6 +531504,12 @@
           "ptc": 3990.0,
           "dinamica": 0.1211,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 4540.0,
+          "ptc": 3990.0,
+          "dinamica": 0.1211,
+          "promo_nominal": ""
         }
       }
     },
@@ -529634,6 +532503,12 @@
           "ptc": 4425.0,
           "dinamica": 0.25,
           "promo_nominal": "2do al 50% ERDINGER | Ofertas Trafico"
+        },
+        "2026-12-19": {
+          "fleje": 5900.0,
+          "ptc": 4425.0,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% ERDINGER | Ofertas Trafico"
         }
       }
     },
@@ -529808,6 +532683,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4600.0,
+          "ptc": 3450.0,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% ERDINGER | Ofertas Trafico"
+        },
+        "2026-12-19": {
           "fleje": 4600.0,
           "ptc": 3450.0,
           "dinamica": 0.25,
@@ -530885,6 +533766,12 @@
           "ptc": 2274.35,
           "dinamica": 0.35,
           "promo_nominal": "2do al 70% Max 48 unidades Combinable STELLA ARTOIS"
+        },
+        "2026-12-19": {
+          "fleje": 3499.0,
+          "ptc": 2274.35,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% Max 48 unidades Combinable STELLA ARTOIS"
         }
       }
     },
@@ -531058,6 +533945,12 @@
           "ptc": 2725.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 2725.0,
+          "ptc": 2725.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -531227,6 +534120,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3800.0,
+          "ptc": 3800.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3800.0,
           "ptc": 3800.0,
           "dinamica": 0.0,
@@ -532496,6 +535395,12 @@
           "ptc": 3300.0,
           "dinamica": 0.25,
           "promo_nominal": "2do al 50% ERDINGER | Ofertas Trafico"
+        },
+        "2026-12-19": {
+          "fleje": 4400.0,
+          "ptc": 3300.0,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% ERDINGER | Ofertas Trafico"
         }
       }
     },
@@ -532691,6 +535596,12 @@
           "ptc": 1371.75,
           "dinamica": 0.25,
           "promo_nominal": "2do al 50% Max 48 unidades Combinable BRAHMA"
+        },
+        "2026-12-19": {
+          "fleje": 1829.0,
+          "ptc": 1371.75,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable BRAHMA"
         }
       }
     },
@@ -532848,6 +535759,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 6700.0,
+          "ptc": 6700.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 6700.0,
           "ptc": 6700.0,
           "dinamica": 0.0,
@@ -533209,6 +536126,12 @@
           "ptc": 6594.0,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 10990.0,
+          "ptc": 6594.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -533342,6 +536265,12 @@
           "promo_nominal": "40%Dto"
         },
         "2026-12-18": {
+          "fleje": 9490.0,
+          "ptc": 5694.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
           "fleje": 9490.0,
           "ptc": 5694.0,
           "dinamica": 0.4,
@@ -533829,6 +536758,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3850.0,
+          "ptc": 2310.0,
+          "dinamica": 0.4,
+          "promo_nominal": "2do al 80% SALTA | Ofertas Trafico"
+        },
+        "2026-12-19": {
           "fleje": 3850.0,
           "ptc": 2310.0,
           "dinamica": 0.4,
@@ -534831,6 +537766,12 @@
           "ptc": 2775.0,
           "dinamica": 0.25,
           "promo_nominal": "2do al 50% ERDINGER | Ofertas Trafico"
+        },
+        "2026-12-19": {
+          "fleje": 3700.0,
+          "ptc": 2775.0,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% ERDINGER | Ofertas Trafico"
         }
       }
     },
@@ -534928,6 +537869,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 3725.0,
+          "ptc": 3725.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 3725.0,
           "ptc": 3725.0,
           "dinamica": 0.0,
@@ -536379,6 +539326,12 @@
           "ptc": 3929.4,
           "dinamica": 0.4,
           "promo_nominal": "40%Dto"
+        },
+        "2026-12-19": {
+          "fleje": 6549.0,
+          "ptc": 3929.4,
+          "dinamica": 0.4,
+          "promo_nominal": "40%Dto"
         }
       }
     },
@@ -536450,6 +539403,12 @@
           "ptc": 7990.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 7990.0,
+          "ptc": 7990.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -536517,6 +539476,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 6990.0,
+          "ptc": 6990.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 6990.0,
           "ptc": 6990.0,
           "dinamica": 0.0,
@@ -538282,6 +541247,12 @@
           "ptc": 4833.0,
           "dinamica": 0.4,
           "promo_nominal": "40% CORONA | Ofertas Trafico"
+        },
+        "2026-12-19": {
+          "fleje": 8055.0,
+          "ptc": 4833.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% CORONA | Ofertas Trafico"
         }
       }
     },
@@ -539175,6 +542146,12 @@
           "ptc": 2957.5,
           "dinamica": 0.35,
           "promo_nominal": "2do al 70% RABIETA | Ofertas Trafico"
+        },
+        "2026-12-19": {
+          "fleje": 4550.0,
+          "ptc": 2957.5,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% RABIETA | Ofertas Trafico"
         }
       }
     },
@@ -539265,6 +542242,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4550.0,
+          "ptc": 2957.5,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% RABIETA | Ofertas Trafico"
+        },
+        "2026-12-19": {
           "fleje": 4550.0,
           "ptc": 2957.5,
           "dinamica": 0.35,
@@ -539547,6 +542530,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 4300.0,
+          "ptc": 4300.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 4300.0,
           "ptc": 4300.0,
           "dinamica": 0.0,
@@ -540857,6 +543846,12 @@
           "ptc": 3345.0,
           "dinamica": 0.25,
           "promo_nominal": "2do al 50% Max 48 unidades Combinable STELLA ARTOIS"
+        },
+        "2026-12-19": {
+          "fleje": 4460.0,
+          "ptc": 3345.0,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% Max 48 unidades Combinable STELLA ARTOIS"
         }
       }
     },
@@ -540892,6 +543887,12 @@
           "ptc": 2950.0,
           "dinamica": 0.0,
           "promo_nominal": ""
+        },
+        "2026-12-19": {
+          "fleje": 2950.0,
+          "ptc": 2950.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
         }
       }
     },
@@ -540923,6 +543924,12 @@
           "promo_nominal": ""
         },
         "2026-12-18": {
+          "fleje": 2950.0,
+          "ptc": 2950.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        },
+        "2026-12-19": {
           "fleje": 2950.0,
           "ptc": 2950.0,
           "dinamica": 0.0,
@@ -541275,6 +544282,1111 @@
           "ptc": 2358.0,
           "dinamica": 0.4,
           "promo_nominal": "40% CERVEZAS | Ecommerce"
+        }
+      }
+    },
+    {
+      "id": "disco-quilmes-cerveza-quilmes-clasica-1lt-ret-bot-10",
+      "cadena": "Disco",
+      "marca": "Quilmes",
+      "sku": "cerveza QUILMES Clasica 1lt Ret - BOT-10",
+      "calibre": "710/730",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 4800.0,
+          "ptc": 3120.0,
+          "dinamica": 0.35,
+          "promo_nominal": "35% QUILMES | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-stella-artois-cerveza-stella-artois-pura-malta-975cc-r",
+      "cadena": "Disco",
+      "marca": "Stella Artois",
+      "sku": "cerveza STELLA ARTOIS Pura Malta 975cc R",
+      "calibre": "710/730",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 7834.0,
+          "ptc": 4700.4,
+          "dinamica": 0.4,
+          "promo_nominal": "40% STELLA ARTOIS | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-corona-cerveza-corona-cero-330cc-po-330-cc",
+      "cadena": "Disco",
+      "marca": "Corona",
+      "sku": "cerveza CORONA Cero 330cc - PO-330-cc. -",
+      "calibre": "330/355",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 3750.0,
+          "ptc": 1875.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 CORONA | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-heineken-cerveza-heineken-rubia-710cc-lat-710-c",
+      "cadena": "Disco",
+      "marca": "Heineken",
+      "sku": "cerveza HEINEKEN Rubia 710cc - LAT-710-c",
+      "calibre": "710/730",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 7050.0,
+          "ptc": 4230.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% CERVEZAS | Ecommerce"
+        }
+      }
+    },
+    {
+      "id": "disco-heineken-cerveza-heineken-rubia-1lt-ret-bot-1-l",
+      "cadena": "Disco",
+      "marca": "Heineken",
+      "sku": "cerveza HEINEKEN Rubia 1lt Ret - BOT-1-l",
+      "calibre": "710/730",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 7834.0,
+          "ptc": 4700.4,
+          "dinamica": 0.4,
+          "promo_nominal": "40% CERVEZAS | Ecommerce"
+        }
+      }
+    },
+    {
+      "id": "disco-patagonia-cerveza-patagonia-vera-ipa-730cc-bot-7",
+      "cadena": "Disco",
+      "marca": "Patagonia",
+      "sku": "cerveza PATAGONIA Vera Ipa 730cc - BOT-7",
+      "calibre": "710/730",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 7600.0,
+          "ptc": 3800.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 PATAGONIA | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-budweiser-cerveza-budweiser-rubia-1lt-ret-bot-10",
+      "cadena": "Disco",
+      "marca": "Budweiser",
+      "sku": "cerveza BUDWEISER Rubia 1lt Ret - BOT-10",
+      "calibre": "710/730",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 5250.0,
+          "ptc": 3150.0,
+          "dinamica": 0.4,
+          "promo_nominal": "2do al 80% BUDWEISER | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-patagonia-cerveza-patagonia-amber-lager-730cc-bo",
+      "cadena": "Disco",
+      "marca": "Patagonia",
+      "sku": "cerveza PATAGONIA Amber Lager 730cc - BO",
+      "calibre": "710/730",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 7600.0,
+          "ptc": 3800.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 PATAGONIA | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-schneider-cerveza-schneider-lager-rubia-473cc-la",
+      "cadena": "Disco",
+      "marca": "Schneider",
+      "sku": "cerveza SCHNEIDER Lager Rubia 473cc - LA",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 3100.0,
+          "ptc": 1860.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% CERVEZAS | Ecommerce"
+        }
+      }
+    },
+    {
+      "id": "disco-michelob-cerveza-michelob-gluten-free-473cc-lat",
+      "cadena": "Disco",
+      "marca": "Michelob",
+      "sku": "cerveza MICHELOB Gluten Free 473cc - LAT",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 3300.0,
+          "ptc": 2145.0,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% MICHELOB | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-antares-cerveza-antares-ipa-473cc-lat-473-ml",
+      "cadena": "Disco",
+      "marca": "Antares",
+      "sku": "cerveza ANTARES IPA 473cc - LAT-473-ml.",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 5000.0,
+          "ptc": 2500.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 FOLLETO NAVIDAD DISCO | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-imperial-cerveza-imperial-golden-473cc-lat-473",
+      "cadena": "Disco",
+      "marca": "Imperial",
+      "sku": "cerveza IMPERIAL Golden 473cc - LAT-473-",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 3850.0,
+          "ptc": 2310.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% CERVEZAS | Ecommerce"
+        }
+      }
+    },
+    {
+      "id": "disco-andes-origen-cerveza-andes-origen-rubia-1lt-bot-1-l",
+      "cadena": "Disco",
+      "marca": "Andes Origen",
+      "sku": "cerveza ANDES ORIGEN Rubia 1lt - BOT-1-l",
+      "calibre": "710/730",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 5950.0,
+          "ptc": 3570.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% ANDES | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-imperial-cerveza-imperial-lager-473cc-lat-473-m",
+      "cadena": "Disco",
+      "marca": "Imperial",
+      "sku": "cerveza IMPERIAL Lager 473cc - LAT-473-m",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 3850.0,
+          "ptc": 2310.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% CERVEZAS | Ecommerce"
+        }
+      }
+    },
+    {
+      "id": "disco-heineken-cerveza-heineken-rubia-330cc-bot-330-c",
+      "cadena": "Disco",
+      "marca": "Heineken",
+      "sku": "cerveza HEINEKEN Rubia 330cc - BOT-330-c",
+      "calibre": "330/355",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 5150.0,
+          "ptc": 3090.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% CERVEZAS | Ecommerce"
+        }
+      }
+    },
+    {
+      "id": "disco-stella-artois-cerveza-stella-artois-rubia-710cc-4un",
+      "cadena": "Disco",
+      "marca": "Stella Artois",
+      "sku": "cerveza STELLA ARTOIS  Rubia 710cc 4un -",
+      "calibre": "710/730",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 25450.0,
+          "ptc": 15270.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% STELLA ARTOIS | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-kunstmann-cerveza-kunstmann-ipa-session-470cc-la",
+      "cadena": "Disco",
+      "marca": "Kunstmann",
+      "sku": "cerveza KUNSTMANN Ipa Session 470cc - LA",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 5500.0,
+          "ptc": 2750.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 KUNSTMANN | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-antares-cerveza-antares-caravana-473cc-lat-473",
+      "cadena": "Disco",
+      "marca": "Antares",
+      "sku": "cerveza ANTARES Caravana 473cc - LAT-473",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 5200.0,
+          "ptc": 2600.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 FOLLETO NAVIDAD DISCO | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-andes-cerveza-andes-ipa-1lt-ret-bot-1-lt",
+      "cadena": "Disco",
+      "marca": "Andes",
+      "sku": "cerveza ANDES Ipa 1lt Ret - BOT-1-lt. -",
+      "calibre": "710/730",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 6300.0,
+          "ptc": 3780.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% ANDES | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-andes-origen-cerveza-andes-origen-roja-1lt-ret-bot",
+      "cadena": "Disco",
+      "marca": "Andes Origen",
+      "sku": "cerveza ANDES ORIGEN Roja 1lt Ret - BOT-",
+      "calibre": "710/730",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 6300.0,
+          "ptc": 3780.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% ANDES | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-schneider-cerveza-schneider-lager-rubia-1lt-bot",
+      "cadena": "Disco",
+      "marca": "Schneider",
+      "sku": "cerveza SCHNEIDER Lager Rubia 1lt - BOT-",
+      "calibre": "710/730",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 5250.0,
+          "ptc": 3150.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% CERVEZAS | Ecommerce"
+        }
+      }
+    },
+    {
+      "id": "disco-imperial-cerveza-imperial-stout-1lt-bot-1-lt",
+      "cadena": "Disco",
+      "marca": "Imperial",
+      "sku": "Cerveza IMPERIAL Stout 1lt - BOT-1-lt. -",
+      "calibre": "710/730",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 6800.0,
+          "ptc": 4080.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% CERVEZAS | Ecommerce"
+        }
+      }
+    },
+    {
+      "id": "disco-imperial-cerveza-imperial-rubia-1lt-bot-1000-ml",
+      "cadena": "Disco",
+      "marca": "Imperial",
+      "sku": "cerveza IMPERIAL Rubia 1lt - BOT-1000-ml",
+      "calibre": "710/730",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 6500.0,
+          "ptc": 3900.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% CERVEZAS | Ecommerce"
+        }
+      }
+    },
+    {
+      "id": "disco-brahma-cerveza-brahma-chopp-473cc-6un-pck-283",
+      "cadena": "Disco",
+      "marca": "Brahma",
+      "sku": "cerveza BRAHMA Chopp 473cc 6un - PCK-283",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 17676.0,
+          "ptc": 11489.4,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% BRAHMA | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-brahma-cerveza-brahma-chopp-354cc-lat-354-ml",
+      "cadena": "Disco",
+      "marca": "Brahma",
+      "sku": "cerveza BRAHMA Chopp 354cc - LAT-354-ml.",
+      "calibre": "330/355",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 2250.0,
+          "ptc": 1462.5,
+          "dinamica": 0.35,
+          "promo_nominal": "35% BRAHMA | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-antares-cerveza-antares-lager-473cc-lat-473-ml",
+      "cadena": "Disco",
+      "marca": "Antares",
+      "sku": "cerveza ANTARES Lager 473cc - LAT-473-ml",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 4250.0,
+          "ptc": 2125.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 FOLLETO NAVIDAD DISCO | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-miller-cerveza-miller-ed-330cc-bot-330-cc",
+      "cadena": "Disco",
+      "marca": "Miller",
+      "sku": "cerveza MILLER ED. 330cc - BOT-330-cc. -",
+      "calibre": "330/355",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 4550.0,
+          "ptc": 2730.0,
+          "dinamica": 0.4,
+          "promo_nominal": "2do al 80% MILLER | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-michelob-cerveza-michelob-gluten-free-473cc-6un",
+      "cadena": "Disco",
+      "marca": "Michelob",
+      "sku": "cerveza MICHELOB Gluten Free 473cc 6un -",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 19750.0,
+          "ptc": 12837.5,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% MICHELOB | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-miller-cerveza-miller-ed-473-lat-473-ml",
+      "cadena": "Disco",
+      "marca": "Miller",
+      "sku": "cerveza MILLER ED. 473 - LAT-473-ml. - (",
+      "calibre": "S/C",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 4250.0,
+          "ptc": 2550.0,
+          "dinamica": 0.4,
+          "promo_nominal": "2do al 80% MILLER | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-guinness-cerveza-guinness-extra-stout-473cc-lat",
+      "cadena": "Disco",
+      "marca": "Guinness",
+      "sku": "cerveza GUINNESS Extra Stout 473cc - LAT",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 4950.0,
+          "ptc": 3217.5,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% GUINNESS | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-pampa-brewing-cerveza-pampa-brewing-honey-473cc-lat-473-cc-sin-atributo",
+      "cadena": "Disco",
+      "marca": "Pampa Brewing",
+      "sku": "cerveza Pampa Brewing Honey 473cc - LAT-473-cc. - (Sin Atributo)",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 3500.0,
+          "ptc": 2275.0,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% PAMPA BREWING | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-pampa-brewing-cerveza-pampa-brewing-golden-ale-473cc",
+      "cadena": "Disco",
+      "marca": "Pampa Brewing",
+      "sku": "cerveza PAMPA BREWING Golden Ale 473cc -",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 3500.0,
+          "ptc": 2275.0,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% PAMPA BREWING | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-antares-cerveza-antares-scotch-473cc-lat-473-c",
+      "cadena": "Disco",
+      "marca": "Antares",
+      "sku": "cerveza ANTARES Scotch 473cc - LAT-473-c",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 5200.0,
+          "ptc": 2600.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 FOLLETO NAVIDAD DISCO | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-antares-cerveza-antares-honey-473cc-lat-473-cc",
+      "cadena": "Disco",
+      "marca": "Antares",
+      "sku": "cerveza ANTARES Honey 473cc - LAT-473-cc",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 5000.0,
+          "ptc": 2500.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 FOLLETO NAVIDAD DISCO | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-patagonia-cerveza-patagonia-vera-ipa-473cc-6un-p",
+      "cadena": "Disco",
+      "marca": "Patagonia",
+      "sku": "cerveza PATAGONIA Vera Ipa 473cc 6un - P",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 32050.0,
+          "ptc": 16025.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 PATAGONIA | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-imperial-cerveza-imperial-apa-473cc-lat-473-ml",
+      "cadena": "Disco",
+      "marca": "Imperial",
+      "sku": "cerveza IMPERIAL Apa 473cc - LAT-473-ml.",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 4100.0,
+          "ptc": 2460.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% CERVEZAS | Ecommerce"
+        }
+      }
+    },
+    {
+      "id": "disco-andes-origen-cerveza-andes-origen-ipa-473cc-pck-6-u",
+      "cadena": "Disco",
+      "marca": "Andes Origen",
+      "sku": "cerveza ANDES ORIGEN Ipa 473cc - PCK-6-u",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 22500.0,
+          "ptc": 13500.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% ANDES | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-patagonia-cerveza-patagonia-24-7-473cc-6un-pck-6",
+      "cadena": "Disco",
+      "marca": "Patagonia",
+      "sku": "cerveza PATAGONIA 24.7 473cc 6un - PCK-6",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 32050.0,
+          "ptc": 16025.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 PATAGONIA | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-warsteiner-cerveza-warsteiner-1lt-retornable-bot",
+      "cadena": "Disco",
+      "marca": "Warsteiner",
+      "sku": "cerveza WARSTEINER 1lt Retornable - BOT-",
+      "calibre": "710/730",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 7450.0,
+          "ptc": 7450.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        }
+      }
+    },
+    {
+      "id": "disco-pampa-brewing-cerveza-pampa-brewing-lager-473cc-lat",
+      "cadena": "Disco",
+      "marca": "Pampa Brewing",
+      "sku": "cerveza PAMPA BREWING Lager 473cc - LAT-",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 3200.0,
+          "ptc": 2080.0,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% PAMPA BREWING | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-peroni-cerveza-rubia-peroni-nastro-azzurro-bote",
+      "cadena": "Disco",
+      "marca": "Peroni",
+      "sku": "CERVEZA RUBIA PERONI NASTRO AZZURRO BOTE",
+      "calibre": "S/C",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 5750.0,
+          "ptc": 5750.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        }
+      }
+    },
+    {
+      "id": "disco-grolsch-cerveza-grolsch-ipa-473cc-lat-473-cc",
+      "cadena": "Disco",
+      "marca": "Grolsch",
+      "sku": "cerveza GROLSCH Ipa 473cc - LAT-473-cc.",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 4850.0,
+          "ptc": 2425.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 GROLSCH | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-bierhaus-cerveza-bierhaus-ipa-473cc-lat-473-cc",
+      "cadena": "Disco",
+      "marca": "Bierhaus",
+      "sku": "cerveza BIERHAUS Ipa 473cc - LAT-473-cc.",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 4750.0,
+          "ptc": 2375.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 BIERHAUS | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-pampa-brewing-cerveza-pampa-brewing-amber-ale-473cc",
+      "cadena": "Disco",
+      "marca": "Pampa Brewing",
+      "sku": "cerveza PAMPA BREWING Amber Ale 473cc -",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 3500.0,
+          "ptc": 2275.0,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% PAMPA BREWING | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-antares-cerveza-antares-kolsch-473cc-lat-473-c",
+      "cadena": "Disco",
+      "marca": "Antares",
+      "sku": "cerveza ANTARES Kolsch 473cc - LAT-473-c",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 5100.0,
+          "ptc": 2550.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 FOLLETO NAVIDAD DISCO | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-miller-cerveza-miller-genuine-draft-710cc-lat",
+      "cadena": "Disco",
+      "marca": "Miller",
+      "sku": "cerveza MILLER Genuine Draft 710cc - LAT",
+      "calibre": "710/730",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 6050.0,
+          "ptc": 3630.0,
+          "dinamica": 0.4,
+          "promo_nominal": "2do al 80% MILLER | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-kunstmann-cerveza-kunstmann-roja-torobayo-470cc",
+      "cadena": "Disco",
+      "marca": "Kunstmann",
+      "sku": "cerveza KUNSTMANN Roja Torobayo 470cc -",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 5500.0,
+          "ptc": 2750.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 KUNSTMANN | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-miller-cerveza-miller-genuine-draft-1lt-ret-b",
+      "cadena": "Disco",
+      "marca": "Miller",
+      "sku": "cerveza MILLER Genuine Draft 1lt Ret - B",
+      "calibre": "710/730",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 7450.0,
+          "ptc": 4470.0,
+          "dinamica": 0.4,
+          "promo_nominal": "2do al 80% MILLER | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-antares-cerveza-antares-lager-330-ml-po-330-ml",
+      "cadena": "Disco",
+      "marca": "Antares",
+      "sku": "cerveza ANTARES Lager 330 mL - PO-330-ml",
+      "calibre": "330/355",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 4150.0,
+          "ptc": 2075.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 FOLLETO NAVIDAD DISCO | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-bierhaus-cerveza-bierhaus-golden-state-lager-473c",
+      "cadena": "Disco",
+      "marca": "Bierhaus",
+      "sku": "cerveza BIERHAUS Golden State Lager 473c",
+      "calibre": "S/C",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 3700.0,
+          "ptc": 1850.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 BIERHAUS | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-bierhaus-cerveza-bierhaus-scotch-473cc-lat-473",
+      "cadena": "Disco",
+      "marca": "Bierhaus",
+      "sku": "cerveza BIERHAUS Scotch 473cc - LAT-473-",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 3700.0,
+          "ptc": 1850.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 BIERHAUS | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-rabieta-cerveza-rabieta-red-honey-473cc-lat-47",
+      "cadena": "Disco",
+      "marca": "Rabieta",
+      "sku": "cerveza RABIETA Red Honey 473cc - LAT-47",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 4550.0,
+          "ptc": 2957.5,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% RABIETA | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-schneider-cerveza-schneider-lager-rubia-473cc-6un",
+      "cadena": "Disco",
+      "marca": "Schneider",
+      "sku": "cerveza SCHNEIDER Lager Rubia 473cc 6un",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 18250.0,
+          "ptc": 10950.0,
+          "dinamica": 0.4,
+          "promo_nominal": "40% CERVEZAS | Ecommerce"
+        }
+      }
+    },
+    {
+      "id": "disco-antares-cerveza-antares-lager-660-ml-bot-660-m",
+      "cadena": "Disco",
+      "marca": "Antares",
+      "sku": "cerveza ANTARES Lager 660 mL - BOT-660-m",
+      "calibre": "710/730",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 5850.0,
+          "ptc": 2925.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 FOLLETO NAVIDAD DISCO | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-salta-cautiva-cerveza-salta-cautiva-rubia-473cc-lat",
+      "cadena": "Disco",
+      "marca": "Salta Cautiva",
+      "sku": "cerveza SALTA CAUTIVA Rubia 473cc - LAT-",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 3850.0,
+          "ptc": 2310.0,
+          "dinamica": 0.4,
+          "promo_nominal": "2do al 80% SALTA | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-cusquena-cerveza-cusque-aa-oscura-330cc-bot-33",
+      "cadena": "Disco",
+      "marca": "Cusqueña",
+      "sku": "cerveza CUSQUE+?ªA Oscura 330cc - BOT-33",
+      "calibre": "330/355",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 4250.0,
+          "ptc": 4250.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        }
+      }
+    },
+    {
+      "id": "disco-rabieta-cerveza-rabieta-red-irish-ale-473cc-la",
+      "cadena": "Disco",
+      "marca": "Rabieta",
+      "sku": "cerveza RABIETA Red Irish Ale 473cc - LA",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 4550.0,
+          "ptc": 2957.5,
+          "dinamica": 0.35,
+          "promo_nominal": "2do al 70% RABIETA | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-bavaria-cerveza-bavaria-lat-500-cc-sin-atr",
+      "cadena": "Disco",
+      "marca": "Bavaria",
+      "sku": "CERVEZA BAVARIA - LAT-500-cc. - (Sin Atr",
+      "calibre": "S/C",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 4700.0,
+          "ptc": 2350.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 BAVARIA | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-erdinger-cerveza-erdinger-bot-500-ml-negra",
+      "cadena": "Disco",
+      "marca": "Erdinger",
+      "sku": "cerveza ERDINGER - BOT-500-ml. - Negra",
+      "calibre": "S/C",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 5900.0,
+          "ptc": 4425.0,
+          "dinamica": 0.25,
+          "promo_nominal": "2do al 50% ERDINGER | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-cusquena-cerveza-cusque-aa-rubia-330cc-bot-330",
+      "cadena": "Disco",
+      "marca": "Cusqueña",
+      "sku": "cerveza CUSQUE+?ªA Rubia 330cc - BOT-330",
+      "calibre": "330/355",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 4600.0,
+          "ptc": 4600.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        }
+      }
+    },
+    {
+      "id": "disco-asahi-cervezas-asahi-super-dry-x330ml-bot-33",
+      "cadena": "Disco",
+      "marca": "Asahi",
+      "sku": "Cervezas ASAHI Super dry x330ml - BOT-33",
+      "calibre": "330/355",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 5550.0,
+          "ptc": 5550.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        }
+      }
+    },
+    {
+      "id": "disco-bavaria-cereveza-bavaria-roja-8-6-lat-500-cc",
+      "cadena": "Disco",
+      "marca": "Bavaria",
+      "sku": "Cereveza BAVARIA roja 8.6 - LAT-500-cc.",
+      "calibre": "S/C",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 8300.0,
+          "ptc": 4150.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 BAVARIA | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-tsingtao-cerveza-tsingtao-botella-640ml-bot-640",
+      "cadena": "Disco",
+      "marca": "Tsingtao",
+      "sku": "CERVEZA TSINGTAO BOTELLA 640ML - BOT-640",
+      "calibre": "710/730",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 9000.0,
+          "ptc": 9000.0,
+          "dinamica": 0.0,
+          "promo_nominal": ""
+        }
+      }
+    },
+    {
+      "id": "disco-bavaria-cerveza-bavaria-8-6-lat-500-cc-sin",
+      "cadena": "Disco",
+      "marca": "Bavaria",
+      "sku": "CERVEZA BAVARIA 8.6 - LAT-500-cc. - (Sin",
+      "calibre": "S/C",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 7850.0,
+          "ptc": 3925.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 BAVARIA | Ofertas Trafico"
+        }
+      }
+    },
+    {
+      "id": "disco-antares-cerveza-antares-playa-grande-473cc-lat",
+      "cadena": "Disco",
+      "marca": "Antares",
+      "sku": "cerveza ANTARES Playa Grande 473cc - LAT",
+      "calibre": "473",
+      "grupo": "Sin clasificar",
+      "segmento": "Sin clasificar",
+      "dates": {
+        "2026-12-19": {
+          "fleje": 4950.0,
+          "ptc": 2475.0,
+          "dinamica": 0.5,
+          "promo_nominal": "2x1 FOLLETO NAVIDAD DISCO | Ofertas Trafico"
         }
       }
     }
