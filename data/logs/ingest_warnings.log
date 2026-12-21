@@ -1309,3 +1309,7 @@
 2026-12-20.csv: SKU nuevo sin catalogo -> 'Jumbo | La Trappe | Cerveza Tripel LA TRAPPE 330ml - BOT-330' (agregado como 'Sin clasificar', revisar data/catalog.json)
 2026-12-20.csv: SKU nuevo sin catalogo -> 'Jumbo | La Trappe | Cerveza Quadrupel LA TRAPPE 330ml - BOT-' (agregado como 'Sin clasificar', revisar data/catalog.json)
 2026-12-20.csv: SKU nuevo sin catalogo -> 'Disco | Andes Origen | cerveza ANDES ORIGEN Negra 473cc 6un - P' (agregado como 'Sin clasificar', revisar data/catalog.json)
+2026-12-21.csv: SKU nuevo sin catalogo -> 'Jumbo | Stella Artois | cerveza STELLA ARTOIS Rubia 473cc 6un -' (agregado como 'Sin clasificar', revisar data/catalog.json)
+2026-12-21.csv: SKU nuevo sin catalogo -> 'Disco | Andes Origen | cerveza ANDES ORIGEN Rubia 710cc 4un - P' (agregado como 'Sin clasificar', revisar data/catalog.json)
+2026-12-21.csv: SKU nuevo sin catalogo -> 'Disco | Andes Origen | cerveza ANDES ORIGEN RUBIA 710cc - LAT-7' (agregado como 'Sin clasificar', revisar data/catalog.json)
+2026-12-21.csv: SKU nuevo sin catalogo -> 'Disco | Brahma | Cerveza Brahma Chopp Lata 269mlx1' (agregado como 'Sin clasificar', revisar data/catalog.json)

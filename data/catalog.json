@@ -9470,5 +9470,37 @@
     "calibre": "473",
     "grupo": "Sin clasificar",
     "segmento": "Sin clasificar"
+  },
+  {
+    "id": "stella-artois-cerveza-stella-artois-rubia-473cc-6un",
+    "marca": "Stella Artois",
+    "sku": "cerveza STELLA ARTOIS Rubia 473cc 6un -",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "andes-origen-cerveza-andes-origen-rubia-710cc-4un-p",
+    "marca": "Andes Origen",
+    "sku": "cerveza ANDES ORIGEN Rubia 710cc 4un - P",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "andes-origen-cerveza-andes-origen-rubia-710cc-lat-7",
+    "marca": "Andes Origen",
+    "sku": "cerveza ANDES ORIGEN RUBIA 710cc - LAT-7",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "brahma-cerveza-brahma-chopp-lata-269mlx1",
+    "marca": "Brahma",
+    "sku": "Cerveza Brahma Chopp Lata 269mlx1",
+    "calibre": "S/C",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
   }
 ]
