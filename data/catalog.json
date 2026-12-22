@@ -9502,5 +9502,29 @@
     "calibre": "S/C",
     "grupo": "Sin clasificar",
     "segmento": "Sin clasificar"
+  },
+  {
+    "id": "quilmes-cerveza-quilmes-stout-1lt-bot-1-lt",
+    "marca": "Quilmes",
+    "sku": "cerveza QUILMES Stout 1lt - BOT-1-lt. -",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "landvik-cerveza-lager-4-5-landvik-330ml-lat-3",
+    "marca": "Landvik",
+    "sku": "Cerveza lager 4 5% LANDVIK 330ml - LAT-3",
+    "calibre": "330/355",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "rabieta-cerveza-rabieta-american-ipa-473cc-lat",
+    "marca": "Rabieta",
+    "sku": "cerveza RABIETA American Ipa 473cc - LAT",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
   }
 ]

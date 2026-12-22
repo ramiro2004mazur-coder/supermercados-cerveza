@@ -1313,3 +1313,6 @@
 2026-12-21.csv: SKU nuevo sin catalogo -> 'Disco | Andes Origen | cerveza ANDES ORIGEN Rubia 710cc 4un - P' (agregado como 'Sin clasificar', revisar data/catalog.json)
 2026-12-21.csv: SKU nuevo sin catalogo -> 'Disco | Andes Origen | cerveza ANDES ORIGEN RUBIA 710cc - LAT-7' (agregado como 'Sin clasificar', revisar data/catalog.json)
 2026-12-21.csv: SKU nuevo sin catalogo -> 'Disco | Brahma | Cerveza Brahma Chopp Lata 269mlx1' (agregado como 'Sin clasificar', revisar data/catalog.json)
+2026-12-22.csv: SKU nuevo sin catalogo -> 'Vea | Quilmes | cerveza QUILMES Stout 1lt - BOT-1-lt. -' (agregado como 'Sin clasificar', revisar data/catalog.json)
+2026-12-22.csv: SKU nuevo sin catalogo -> 'Vea | Landvik | Cerveza lager 4 5% LANDVIK 330ml - LAT-3' (agregado como 'Sin clasificar', revisar data/catalog.json)
+2026-12-22.csv: SKU nuevo sin catalogo -> 'Vea | Rabieta | cerveza RABIETA American Ipa 473cc - LAT' (agregado como 'Sin clasificar', revisar data/catalog.json)
