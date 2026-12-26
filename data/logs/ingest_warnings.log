@@ -1316,3 +1316,5 @@
 2026-12-22.csv: SKU nuevo sin catalogo -> 'Vea | Quilmes | cerveza QUILMES Stout 1lt - BOT-1-lt. -' (agregado como 'Sin clasificar', revisar data/catalog.json)
 2026-12-22.csv: SKU nuevo sin catalogo -> 'Vea | Landvik | Cerveza lager 4 5% LANDVIK 330ml - LAT-3' (agregado como 'Sin clasificar', revisar data/catalog.json)
 2026-12-22.csv: SKU nuevo sin catalogo -> 'Vea | Rabieta | cerveza RABIETA American Ipa 473cc - LAT' (agregado como 'Sin clasificar', revisar data/catalog.json)
+2026-12-26.csv: SKU nuevo sin catalogo -> 'Disco | Brahma | cerveza BRAHMA Chopp 473cc - LAT-473-ml.' (agregado como 'Sin clasificar', revisar data/catalog.json)
+2026-12-26.csv: SKU nuevo sin catalogo -> 'Disco | Patagonia | cerveza PATAGONIA Vera Ipa 473cc - LAT-4' (agregado como 'Sin clasificar', revisar data/catalog.json)
