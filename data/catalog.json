@@ -9542,5 +9542,61 @@
     "calibre": "473",
     "grupo": "Sin clasificar",
     "segmento": "Sin clasificar"
+  },
+  {
+    "id": "antares-cerveza-antares-honey-473-ml",
+    "marca": "Antares",
+    "sku": "Cerveza Antares Honey 473 Ml",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "pampa-brewing-cerveza-pampa-brewing-honey-473cc",
+    "marca": "Pampa Brewing",
+    "sku": "Cerveza Pampa Brewing Honey 473cc",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "pampa-brewing-cerveza-pampa-brewing-golden-ale-473-ml",
+    "marca": "Pampa Brewing",
+    "sku": "Cerveza Pampa Brewing Golden Ale 473 Ml",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "flensburger-cerveza-flensburger-gold-botella-swing-top-0-5",
+    "marca": "Flensburger",
+    "sku": "Cerveza Flensburger Gold Botella Swing-top 0,5",
+    "calibre": "S/C",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "flensburger-cerveza-flensburger-pilsener-330-ml",
+    "marca": "Flensburger",
+    "sku": "Cerveza Flensburger Pilsener 330 Ml",
+    "calibre": "330/355",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "flensburger-cerveza-gold-bot-flensburger-330cc",
+    "marca": "Flensburger",
+    "sku": "Cerveza Gold Bot Flensburger 330cc",
+    "calibre": "330/355",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "heineken-cerveza-heineken-cero-330-ml",
+    "marca": "Heineken",
+    "sku": "Cerveza Heineken Cero 330 Ml",
+    "calibre": "330/355",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
   }
 ]
