@@ -9598,5 +9598,45 @@
     "calibre": "330/355",
     "grupo": "Sin clasificar",
     "segmento": "Sin clasificar"
+  },
+  {
+    "id": "patagonia-cerveza-blanca-patagonia-vera-ipa-473-ml",
+    "marca": "Patagonia",
+    "sku": "Cerveza blanca Patagonia Vera Ipa 473 ml",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "quilmes-cerveza-blanca-quilmes-lata-269-ml",
+    "marca": "Quilmes",
+    "sku": "Cerveza blanca Quilmes lata 269 ml",
+    "calibre": "275",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "stella-artois-cerveza-pure-gold-stella-artois-lata-710-ml",
+    "marca": "Stella Artois",
+    "sku": "Cerveza Pure Gold Stella Artois lata 710 ml",
+    "calibre": "710/730",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "blue-moon-cerveza-belgian-white-blue-moon-473-ml",
+    "marca": "Blue Moon",
+    "sku": "Cerveza Belgian White Blue Moon 473 Ml.",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "antares-cerveza-antares-xpa-473-ml-lat-473-ml",
+    "marca": "Antares",
+    "sku": "cerveza ANTARES Xpa 473 mL - LAT-473-ml.",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
   }
 ]
