@@ -9638,5 +9638,21 @@
     "calibre": "473",
     "grupo": "Sin clasificar",
     "segmento": "Sin clasificar"
+  },
+  {
+    "id": "ambar-cerveza-especial-sin-gluten-ambar-porron-330-ml",
+    "marca": "Ambar",
+    "sku": "Cerveza especial sin gluten Ambar porrón 330 ml",
+    "calibre": "330/355",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
+  },
+  {
+    "id": "santa-fe-cerveza-santa-fe-lager-473cc",
+    "marca": "Santa Fe",
+    "sku": "Cerveza Santa Fe Lager 473cc",
+    "calibre": "473",
+    "grupo": "Sin clasificar",
+    "segmento": "Sin clasificar"
   }
 ]
